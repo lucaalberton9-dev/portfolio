@@ -3,158 +3,221 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Luca Alberton · Portfolio</title>
+<title>Luca Alberton portfolio</title>
+<meta name="claude:search" content="Personal portfolio of a project manager working on agentic AI workflows. Graphite and red poster-style hero with an illustrated project plan wired to AI agents and a human sign-off, a projects section and a first case study with interactive app demos on fictional data. Also known as resume site, case study page.">
 <meta name="description" content="Portfolio of Luca Alberton, Project Manager: project management and agentic AI workflows. First case study: the AI transition of a solar and wind O&M project office, with interactive demos on fictional data.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--ink:light-dark(#06222e,#e6f4f8);--soft:light-dark(#3d5a66,#9fbdc8);--panel:light-dark(#ffffff,#0c3242);--line:light-dark(#b9dbe6,#1d4c5e);--hot:#ff2e7e;--deep:#06222e;--sun:light-dark(#0b7ea3,#5fd0f2)}
+:root{color-scheme:light dark;--g:#26292e;--g2:#33373d;--lime:#eceef0;--coral:#b3122e;--bg:light-dark(#ffffff,#141619);--ink:light-dark(#16181b,#eceef0);--soft:light-dark(#555b63,#a7adb5);--tint:light-dark(#f1f2f4,#1d2024);--card:light-dark(#ffffff,#22252a);--line:light-dark(#dfe2e6,#34383e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0 0 .4em}
-h2{font-size:clamp(28px,4vw,44px)}h3{font-size:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0 0 .45em;letter-spacing:0}
+h2{font-size:clamp(36px,4.8vw,58px)}h3{font-size:24px}
 p{max-width:68ch}a{color:inherit}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1240px;margin:0 auto}
 .lead{font-size:18px;color:var(--soft)}
 .note{font-size:13px;color:var(--soft)}
-.kicker{font:600 13px Inter;letter-spacing:.08em;text-transform:uppercase;color:var(--sun);margin:0 0 10px}
-button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);padding:0 14px}
-button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
-button[aria-pressed=true]{background:var(--deep);color:#e6f4f8;border-color:var(--deep)}
-input{font:16px Inter,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--panel);color:var(--ink)}
+.label{font-weight:600;font-size:14px;color:var(--coral);margin:0 0 12px}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:0 14px}
+button:focus-visible,input:focus-visible,a:focus-visible,g:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+input{font:16px Inter,sans-serif;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--card);color:var(--ink)}
 .scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.green{background:var(--g);color:#fff}.green .lead,.green .note{color:#c4c8cd}
+.tint{background:var(--tint)}
 
-nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#e6f4f8;padding:0 max(5vw,16px)}
-nav .wrap{display:flex;gap:18px;align-items:center;min-height:56px}
-nav b{font-family:"Space Grotesk";font-size:17px;white-space:nowrap;margin-inline-end:auto}
-nav .scroll{display:flex;gap:18px}
-nav a{text-decoration:none;font-size:14px;opacity:.85;white-space:nowrap}nav a:hover{opacity:1;color:#fff}
-.lang{display:flex;border:1px solid #1d4c5e;border-radius:10px;overflow:hidden;flex:none}
-.lang button{min-height:34px;border:0;border-radius:0;background:transparent;color:#e6f4f8;padding:0 10px;font-size:13px;font-weight:600}
-.lang button[aria-pressed=true]{background:var(--hot);color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--g);color:var(--lime);padding:0 max(5vw,16px);border-bottom:1px solid #ffffff1f}
+nav .wrap{display:flex;gap:18px;align-items:center;min-height:60px}
+nav b{font-family:"Instrument Serif";font-size:22px;font-weight:400;white-space:nowrap;margin-inline-end:auto;color:#fff;flex:none}
+nav .scroll{display:flex;gap:20px}
+nav a{text-decoration:none;font-size:14px;opacity:.8;white-space:nowrap}nav a:hover{opacity:1}
+.lang{display:flex;border:1px solid #ffffff33;border-radius:999px;overflow:hidden;flex:none}
+.lang button{min-height:32px;border:0;border-radius:0;background:transparent;color:var(--lime);padding:0 12px;font-size:13px;font-weight:600}
+.lang button[aria-pressed=true]{background:var(--coral);color:#fff}
 
-.intro .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
-.intro h1{font-size:clamp(40px,6vw,68px)}
-.focus{display:grid;gap:10px}
-.focus div{border-top:2px solid var(--ink);padding-top:8px}
-.focus b{font-family:"Space Grotesk";font-size:18px;display:block}
-.focus span{font-size:14px;color:var(--soft)}
-.projects{background:var(--panel)}
-.pcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:22px}
-.pcard{display:block;border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--bg);text-decoration:none}
-.pcard:hover{border-color:var(--hot)}
-.pcard h3{margin:6px 0 6px}.pcard p{margin:0;color:var(--soft);font-size:15px}
-.pcard .meta{font-size:13px;color:var(--sun);font-weight:600}
-.pcard.soon{border-style:dashed;background:transparent}
-.pcard .go{display:inline-block;margin-top:12px;font-weight:600;color:var(--hot)}
-.case{background:var(--deep);color:#e6f4f8;padding:28px max(5vw,16px)}
-.case p{color:#9fbdc8;margin:0}.case h2{margin:0 0 6px}
+.intro{padding-top:clamp(36px,5vw,72px)}
+.intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.intro h1{font-size:clamp(60px,9vw,118px);line-height:.92;color:#fff;margin-bottom:.25em}
+.intro .role{font-size:clamp(19px,2vw,23px);color:var(--lime);font-weight:600;margin:0 0 18px}
+.intro .lead{color:#d3d6da}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.cta a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:999px;text-decoration:none;font-weight:600}
+.cta .pri{background:var(--coral);color:#fff}.cta .sec{border:1px solid #ffffff55;color:#fff}
+.cta a:hover{filter:brightness(1.06)}
+.focus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px}
+.focus div{border-top:1px solid #ffffff40;padding-top:10px}
+.focus b{font-family:Inter;font-size:17px;display:block;color:#fff}
+.focus span{font-size:14px;color:#c4c8cd}
+#scene{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px -30px #00000099}
+.rotor{animation:spin 7s linear infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{opacity:.35}}
+
+.pcards{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;margin-top:26px}
+.pcard.main{grid-row:span 2}
+.pcard.alt{background:var(--tint)}
+.pcard.alt p{font-size:15px;color:var(--soft)}
+.pcard.alt h3{font-size:clamp(24px,2.4vw,32px)}
+.pcard.soon .cta{margin-top:18px}
+.pcard{display:block;border-radius:24px;padding:clamp(22px,3vw,34px);text-decoration:none;position:relative;overflow:hidden}
+.pcard.main{background:var(--g);color:#fff}
+.pcard.main:hover{background:var(--g2)}
+.pcard h3{font-size:clamp(30px,3.2vw,42px);margin:6px 0 10px}
+.pcard p{margin:0;font-size:16px}
+.pcard.main p{color:#d3d6da}
+.pcard .meta{font-size:14px;font-weight:600;color:var(--lime)}
+.pnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px}
+.pnums strong{display:block;font:400 clamp(40px,4.6vw,60px)/1 "Instrument Serif",Georgia,serif;color:var(--lime)}
+.pnums span{font-size:13px;color:#c4c8cd}
+.pcard .go{display:inline-flex;margin-top:22px;font-weight:600;color:#fff;background:var(--coral);border-radius:999px;padding:10px 18px}
+.pcard.soon{border:2px dashed var(--line);background:transparent;color:var(--ink);display:flex;flex-direction:column;justify-content:center}
+.pcard.soon .meta{color:var(--coral)}.pcard.soon p{color:var(--soft)}
+@media(max-width:860px){.pcard.main{grid-row:auto}.intro .wrap,.pcards{grid-template-columns:minmax(0,1fr)}.pnums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.case{background:var(--coral);color:#fff;padding-block:clamp(28px,4vw,48px)}
+.case .wrap{display:flex;gap:16px 40px;align-items:end;justify-content:space-between;flex-wrap:wrap}
+.case h2{margin:0;color:#fff}
+.case .label{color:#fff;opacity:.85;margin-bottom:8px}
+.case p{margin:0;color:#fff}
+.case nav{all:unset}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid #ffffff80;border-radius:999px;padding:8px 14px}
+.chips a:hover{background:#fff;color:var(--coral)}
 
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h2{font-size:clamp(30px,4.4vw,48px)}
-.who{font-weight:600;color:var(--sun);margin:0 0 14px}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}
-.figs div{border-top:2px solid var(--ink);padding-top:8px}
-.figs strong{display:block;font:700 clamp(28px,3.4vw,40px)/1 "Space Grotesk"}
+.who{font-weight:600;color:var(--coral);margin:0 0 14px}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.figs div{background:var(--tint);border-radius:16px;padding:14px}
+.figs strong{display:block;font:700 clamp(30px,3.4vw,44px)/1 "Instrument Serif";color:var(--g)}
+:root[data-theme=dark] .figs strong{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .figs strong{color:var(--lime)}}
 .figs span{font-size:13px;color:var(--soft)}
 #eco{width:100%;height:auto;display:block}
 #eco .n{cursor:pointer}
-#eco .n:hover circle,#eco .n.on circle{stroke:var(--hot);stroke-width:3}
-.ecoinfo{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:96px;margin-top:10px}
+#eco .n:hover circle,#eco .n.on circle{stroke:var(--coral);stroke-width:4}
+.ecoinfo{background:var(--tint);border-radius:16px;padding:16px 18px;min-height:96px;margin-top:10px}
 .ecoinfo h3{margin:0 0 4px}.ecoinfo p{margin:0;color:var(--soft)}
-@media(max-width:860px){.hero .wrap,.intro .wrap{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
-.skills{background:var(--panel)}
-.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:26px 0 18px}
-.step{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--bg);text-align:left;min-height:auto;display:block}
-.step b{display:block;font-family:"Space Grotesk";font-size:18px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:30px 0 18px;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.step{border:0;border-right:1px solid var(--line);border-radius:0;padding:16px;background:var(--card);text-align:left;min-height:auto;display:block;position:relative}
+.step:last-child{border-right:0}
+.step b{display:block;font-family:Inter;font-size:19px}
 .step span{font-size:13px;color:var(--soft)}
-.step[aria-pressed=true] span{color:#9fbdc8}
-.filt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-.filt button[aria-pressed=true]{background:var(--hot);border-color:var(--hot);color:#fff}
+.step[aria-pressed=true]{background:var(--g);color:#fff}
+.step[aria-pressed=true] span{color:#c4c8cd}
+.filt{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.filt button{border-radius:999px}
+.filt button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#fff}
 .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
-.sk{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg)}
-.sk h3{font-size:16px;margin:0 0 4px;font-family:Inter;font-weight:600}
+.sk{border-radius:16px;padding:16px 18px;background:var(--card);border:1px solid var(--line)}
+.sk h3{font-size:16px;margin:0 0 4px;font-family:Inter;font-weight:600;line-height:1.3}
 .sk p{margin:0;font-size:14px;color:var(--soft)}
-.tag{display:inline-block;font-size:12px;border-radius:99px;padding:2px 8px;margin:8px 6px 0 0;background:var(--line)}
-.tag.ut{background:var(--hot);color:#fff}
-@media(max-width:860px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tag{display:inline-block;font-size:12px;border-radius:99px;padding:2px 9px;margin:10px 6px 0 0;background:var(--tint);color:var(--soft)}
+.tag.ut{background:var(--coral);color:#fff}
+@media(max-width:860px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.step{border-bottom:1px solid var(--line)}}
 
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 0}
-.tabs button[aria-selected=true]{background:var(--deep);color:#e6f4f8;border-color:var(--deep)}
-.app{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:24px;margin-top:18px;align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 0}
+.tabs button{border-radius:999px;font-weight:600;font-size:14px}
+.tabs button[aria-selected=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.app{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:28px;margin-top:20px;align-items:start}
+.app .desc h3{font-size:32px}
 .app .desc p{color:var(--soft)}
 .app ul{padding-left:18px;margin:8px 0;color:var(--soft)}
-.dev{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 18px 40px -24px rgba(6,34,46,.5)}
-.bar{background:var(--deep);color:#e6f4f8;display:flex;align-items:center;gap:10px;padding:10px 14px;font:600 14px "Space Grotesk"}
-.bar i{width:10px;height:10px;border-radius:50%;background:var(--hot);display:inline-block}
-.bar small{margin-inline-start:auto;font:12px Inter;opacity:.7}
-.body{padding:14px}
+.app li::marker{color:var(--coral)}
+.dev{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -36px #26292e88}
+.bar{background:var(--g);color:#fff;display:flex;align-items:center;gap:7px;padding:11px 16px;font:600 14px Inter}
+.bar i{width:10px;height:10px;border-radius:50%;background:#ffffff40;display:inline-block}.bar i:first-child{background:var(--coral)}
+.bar b{margin-left:8px}
+.bar small{margin-inline-start:auto;font:12px Inter;color:var(--lime)}
+.body{padding:16px}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
 th{font-weight:600;color:var(--soft);font-size:13px}
 .cell{width:100%;min-height:40px;font-size:12px;padding:2px 4px;border-radius:8px}
-.c0{background:transparent;color:var(--soft)}.c1{background:#0b7ea3;color:#fff;border-color:#0b7ea3}.c2{background:#2b9e6b;color:#fff;border-color:#2b9e6b}.c3{background:#ff2e7e;color:#fff;border-color:#ff2e7e}.c4{background:#6b7c85;color:#fff;border-color:#6b7c85}
+.c0{background:transparent;color:var(--soft)}.c1{background:#0b7ea3;color:#fff;border-color:#0b7ea3}.c2{background:#2b9e6b;color:#fff;border-color:#2b9e6b}.c3{background:#b3122e;color:#fff;border-color:#b3122e}.c4{background:#6b7c85;color:#fff;border-color:#6b7c85}
 .chip{display:inline-block;font-size:12px;border-radius:99px;padding:3px 9px;white-space:nowrap}
-.ok{background:#2b9e6b;color:#fff}.due{background:#ff2e7e;color:#fff}.plan{background:#0b7ea3;color:#fff}.na{background:var(--line)}
+.ok{background:#2b9e6b;color:#fff}.due{background:#b3122e;color:#fff}.plan{background:#0b7ea3;color:#fff}.na{background:var(--tint);color:var(--soft)}
 .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
-.row button{min-height:36px;font-size:13px}
-.vbar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.vbar div{height:100%;background:#2b9e6b}
-.vbar div.hi{background:#ff2e7e}
+.row button{min-height:36px;font-size:13px;border-radius:999px}
+.vbar{height:10px;border-radius:5px;background:var(--tint);overflow:hidden}.vbar div{height:100%;background:#2b9e6b}
+.vbar div.hi{background:#b3122e}
 .spark{display:flex;gap:2px;align-items:flex-end;height:28px}.spark i{flex:1;background:#2b9e6b;border-radius:2px 2px 0 0;opacity:.8}
 @media(max-width:860px){.app{grid-template-columns:minmax(0,1fr)}}
 
-
 .mapw{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px;align-items:start}
-.map{background:light-dark(#eef7fa,#082a38);border:1px solid var(--line);border-radius:12px;padding:10px;display:grid;gap:8px}
+.map{background:#1c1f23;border-radius:14px;padding:12px;display:grid;gap:8px}
 .tbl{display:grid;gap:2px}
-.tbl small{font-size:10px;color:var(--soft);grid-column:1/-1}
-.mod{min-height:22px;padding:0;border-radius:3px;font-size:9px;background:#1d4c5e;border:1px solid #0c3242;color:#e6f4f8}
-.mod.s1{background:#ff2e7e;border-color:#ff2e7e}
-.mod.s2{background:#f0a020;border-color:#f0a020;color:#06222e}
+.tbl small{font-size:10px;color:#c4c8cd;grid-column:1/-1}
+.mod{min-height:22px;padding:0;border-radius:3px;font-size:9px;background:linear-gradient(135deg,#5b8fa8,#2d5a70);border:1px solid #1c1f23;color:#eceef0}
+.mod.s1{background:#b3122e;border-color:#b3122e;color:#fff}
+.mod.s2{background:#ffc845;border-color:#ffc845;color:#16181b}
 .mod.done{background:#2b9e6b;border-color:#2b9e6b}
-.mod.prop{outline:2px dashed #ff2e7e;outline-offset:1px}
-.mod.sel{box-shadow:0 0 0 3px var(--sun)}
-.info{border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;background:var(--bg)}
-.info h3{font-size:15px;margin:0 0 6px;font-family:Inter;font-weight:600}
+.mod.prop{outline:2px dashed #b3122e;outline-offset:1px}
+.mod.sel{box-shadow:0 0 0 3px var(--lime)}
+.info{border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;background:var(--tint)}
+.info h3{font-size:15px;margin:0 0 6px;font-family:Inter;font-weight:600;line-height:1.3}
 .info dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;margin:0}
 .info dt{color:var(--soft)}.info dd{margin:0}
-.info button{min-height:34px;font-size:13px;margin-top:8px}
+.info button{min-height:34px;font-size:13px;margin-top:8px;border-radius:999px}
 .leg{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--soft)}
 .leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .chk{display:flex;align-items:center;gap:6px;font-size:13px}
-.chk input{min-height:auto;width:18px;height:18px}
-.toast{font-size:13px;color:var(--sun);min-height:20px;margin:6px 0 0}
+.chk input{min-height:auto;width:18px;height:18px;accent-color:#26292e}
+.toast{font-size:13px;color:var(--coral);min-height:20px;margin:6px 0 0;font-weight:600}
 @media(max-width:700px){.mapw{grid-template-columns:minmax(0,1fr)}}
 
-.brain{background:var(--deep);color:#e6f4f8}
-.brain .lead,.brain .note{color:#9fbdc8}
-.brain .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center}
+.brain .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.brain h2{color:#fff}
 #net{width:100%;height:auto;display:block}
-.pipe{display:grid;gap:8px;margin-top:16px}
-.pipe div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;border-top:1px solid #1d4c5e;padding-top:8px;font-size:15px}
-.pipe b{font-family:"Space Grotesk";color:#5fd0f2}
+.pipe{display:grid;gap:0;margin-top:18px}
+.pipe div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;border-top:1px solid #ffffff2a;padding:10px 0;font-size:15px}
+.pipe b{font-family:Inter;color:var(--lime)}
 @media(max-width:860px){.brain .wrap{grid-template-columns:minmax(0,1fr)}}
 
-.tl{display:grid;gap:0;margin-top:22px}
-.tl>div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:14px 0;border-top:1px solid var(--line)}
-.tl b{font-family:"Space Grotesk";font-size:18px}
-.tl h3{font-size:18px;margin:0 0 2px}.tl p{margin:0;color:var(--soft)}
-@media(max-width:600px){.tl>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.tl{display:grid;margin-top:28px;position:relative}
+.tl>div{display:grid;grid-template-columns:130px 28px minmax(0,1fr);gap:14px;padding:0 0 26px}
+.tl>div::before{content:"";grid-column:2;grid-row:1;justify-self:center;width:14px;height:14px;border-radius:50%;background:var(--coral);margin-top:5px;box-shadow:0 0 0 5px light-dark(#fbd3d6,#3d1d20)}
+.tl>div::after{content:"";grid-column:2;grid-row:1;justify-self:center;width:2px;background:var(--line);margin-top:26px;height:calc(100% + 4px)}
+.tl>div:last-child::after{display:none}
+.tl b{font-family:"Instrument Serif";font-size:24px;font-weight:400;grid-column:1;grid-row:1;color:var(--g)}
+:root[data-theme=dark] .tl b{color:var(--lime)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tl b{color:var(--lime)}}
+.tl span{grid-column:3;grid-row:1}
+.tl h3{font-size:19px;margin:0 0 4px}.tl p{margin:0;color:var(--soft)}
+@media(max-width:600px){.tl>div{grid-template-columns:22px minmax(0,1fr);gap:4px 12px}.tl>div::before,.tl>div::after{grid-column:1;grid-row:1/3}.tl b{grid-column:2;grid-row:1}.tl span{grid-column:2;grid-row:2}}
 
-.pr{background:var(--panel)}
-.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
-.pgrid div{border-top:3px solid var(--hot);padding-top:10px}
-.pgrid h3{font-size:18px}.pgrid p{margin:0;color:var(--soft);font-size:15px}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
+.pgrid div{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.pgrid svg{width:36px;height:36px;display:block;margin-bottom:14px}
+.pgrid h3{font-size:19px}.pgrid p{margin:0;color:var(--soft);font-size:15px}
 @media(max-width:860px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.pgrid{grid-template-columns:minmax(0,1fr)}}
 
-footer{background:var(--deep);color:#e6f4f8}
 footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:end}
-footer h2{margin:0}footer p{color:#9fbdc8;margin:6px 0 0}
-footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--hot);color:#fff;text-decoration:none;font-weight:600}
+footer h2{margin:0;font-size:clamp(34px,5vw,56px);color:#fff}footer p{color:#c4c8cd;margin:8px 0 0}
+footer a.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:999px;background:var(--coral);color:#fff;text-decoration:none;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:640px){nav .scroll{display:none}}
+
+.wire{animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-20}}
+.pcard.alt .meta{color:var(--coral)}
+.pcard.main{display:flex;flex-direction:column}
+.pcard.main .pnums{margin-top:auto;padding-top:28px;margin-bottom:6px}
+.pcard.main .go{align-self:flex-start;margin-top:22px}
+.pcard.main p{font-size:18px;max-width:46ch}
+.pcard.main .pnums strong{font-size:clamp(60px,6.6vw,92px)}
+.pcard.main .pnums span{font-size:14px}
+.tl h3{font-size:26px}
+.tl>div{grid-template-columns:150px 28px minmax(0,1fr)}
+.tl b{font-size:24px}
+.plist{list-style:none;margin:26px 0 0;padding:0}
+.plist li{border-top:1px solid #ffffff2a;padding:14px 0;font-family:"Instrument Serif",Georgia,serif;font-size:clamp(22px,2vw,28px);line-height:1.2;color:#fff}
+.plist li:last-child{border-bottom:1px solid #ffffff2a}
 </style>
 </head>
 <body>
@@ -162,39 +225,68 @@ footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18
 <nav><div class="wrap"><b>Luca Alberton</b><div class="scroll"><a href="#about" data-i18n="nav_about">About</a><a href="#projects" data-i18n="nav_projects">Projects</a><a href="#ai-transition" data-i18n="nav_ai">AI transition</a><a href="#apps" data-i18n="nav_apps">App demos</a><a href="#contact" data-i18n="nav_contact">Contact</a></div>
 <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="it" aria-pressed="false">IT</button></div></div></nav>
 
-<header class="band intro" id="about"><div class="wrap">
+<header class="band intro green" id="about"><div class="wrap">
  <div>
-  <p class="kicker" data-i18n="intro_k">Portfolio</p>
   <h1>Luca Alberton</h1>
-  <p class="lead" data-i18n="intro_lead">Project Manager. I run projects and design agentic AI workflows that turn an office's daily procedures into repeatable, verifiable work. This page collects my work, one project at a time.</p>
+  <p class="role" data-i18n="intro_role">Project Manager · Agentic AI workflows</p>
+  <p class="lead" data-i18n="intro_lead">I run projects and design agentic AI workflows that turn an office's daily procedures into repeatable, verifiable work. This page collects my work, one project at a time.</p>
+  <div class="cta"><a class="pri" href="#ai-transition" data-i18n="cta1">See the AI transition</a><a class="sec" href="https://www.linkedin.com/in/albertonluca99">LinkedIn</a></div>
+  <div class="focus">
+   <div><b data-i18n="f1_t">Project management</b><span data-i18n="f1_d">Currently Project Manager at Reflow S.r.l. (ESPE Spa group).</span></div>
+   <div><b data-i18n="f2_t">Agentic AI workflows</b><span data-i18n="f2_d">AI skills, internal web apps and knowledge bases, built and maintained by me.</span></div>
+  </div>
  </div>
- <div class="focus">
-  <div><b data-i18n="f1_t">Project management</b><span data-i18n="f1_d">Multi-site solar and wind O&amp;M portfolio at Reflow S.r.l. (ESPE Spa group).</span></div>
-  <div><b data-i18n="f2_t">Agentic AI workflows</b><span data-i18n="f2_d">AI skills, internal web apps and knowledge bases, built and maintained by me.</span></div>
- </div>
+ <svg id="scene" viewBox="0 0 640 500" role="img" aria-label="Illustration: a project plan with AI agents plugged into its tasks and a human sign-off"><defs>
+<linearGradient id="bgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3e45"/><stop offset="1" stop-color="#202327"/></linearGradient>
+<linearGradient id="panelG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f7f8"/><stop offset="1" stop-color="#e3e6e9"/></linearGradient>
+<linearGradient id="redG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b3122e"/><stop offset="1" stop-color="#b3122e" stop-opacity=".82"/></linearGradient>
+<clipPath id="frame"><rect width="640" height="500" rx="28"/></clipPath>
+</defs><g clip-path="url(#frame)">
+<rect width="640" height="500" fill="url(#bgG)"/><line x1="40" y1="0" x2="40" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="80" y1="0" x2="80" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="120" y1="0" x2="120" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="160" y1="0" x2="160" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="200" y1="0" x2="200" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="240" y1="0" x2="240" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="280" y1="0" x2="280" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="320" y1="0" x2="320" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="360" y1="0" x2="360" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="400" y1="0" x2="400" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="440" y1="0" x2="440" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="480" y1="0" x2="480" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="520" y1="0" x2="520" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="560" y1="0" x2="560" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="600" y1="0" x2="600" y2="500" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="40" x2="640" y2="40" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="80" x2="640" y2="80" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="120" x2="640" y2="120" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="160" x2="640" y2="160" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="200" x2="640" y2="200" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="240" x2="640" y2="240" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="280" x2="640" y2="280" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="320" x2="640" y2="320" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="360" x2="640" y2="360" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="400" x2="640" y2="400" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="440" x2="640" y2="440" stroke="#ffffff" stroke-opacity=".04"/><line x1="0" y1="480" x2="640" y2="480" stroke="#ffffff" stroke-opacity=".04"/><rect x="66" y="166" width="440" height="300" rx="18" fill="#000" fill-opacity=".35"/><rect x="56" y="150" width="440" height="300" rx="18" fill="url(#panelG)"/><rect x="56" y="150" width="440" height="44" rx="18" fill="#2c3036"/><rect x="56" y="176" width="440" height="18" fill="#2c3036"/><circle cx="80" cy="172" r="5" fill="#b3122e"/><circle cx="96" cy="172" r="5" fill="#ffffff55"/><circle cx="112" cy="172" r="5" fill="#ffffff55"/><text x="132" y="177" fill="#eceef0" font-size="14" font-weight="600" font-family="Inter,sans-serif">Project plan</text><line x1="170" y1="206" x2="170" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="176" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W1</text><line x1="222" y1="206" x2="222" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="228" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W2</text><line x1="274" y1="206" x2="274" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="280" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W3</text><line x1="326" y1="206" x2="326" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="332" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W4</text><line x1="378" y1="206" x2="378" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="384" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W5</text><line x1="430" y1="206" x2="430" y2="436" stroke="#c9cdd2" stroke-dasharray="3 4"/><text x="436" y="220" fill="#7a8089" font-size="11" font-family="Inter,sans-serif">W6</text><text x="76" y="257" fill="#2c3036" font-size="13" font-weight="600" font-family="Inter,sans-serif">Plan</text><rect x="170" y="242" width="110" height="22" rx="11" fill="#7b828b"/><rect x="170" y="242" width="60.50000000000001" height="22" rx="11" fill="#ffffff" fill-opacity=".18"/><text x="76" y="297" fill="#2c3036" font-size="13" font-weight="600" font-family="Inter,sans-serif">Build</text><rect x="240" y="282" width="150" height="22" rx="11" fill="url(#redG)"/><rect x="240" y="282" width="82.5" height="22" rx="11" fill="#ffffff" fill-opacity=".18"/><text x="76" y="337" fill="#2c3036" font-size="13" font-weight="600" font-family="Inter,sans-serif">Automate</text><rect x="300" y="322" width="140" height="22" rx="11" fill="url(#redG)"/><rect x="300" y="322" width="77.0" height="22" rx="11" fill="#ffffff" fill-opacity=".18"/><text x="76" y="377" fill="#2c3036" font-size="13" font-weight="600" font-family="Inter,sans-serif">Test</text><rect x="380" y="362" width="80" height="22" rx="11" fill="#7b828b"/><rect x="380" y="362" width="44.0" height="22" rx="11" fill="#ffffff" fill-opacity=".18"/><text x="76" y="417" fill="#2c3036" font-size="13" font-weight="600" font-family="Inter,sans-serif">Review</text><rect x="420" y="402" width="60" height="22" rx="11" fill="#7b828b"/><rect x="420" y="402" width="33.0" height="22" rx="11" fill="#ffffff" fill-opacity=".18"/><line x1="540" y1="96" x2="470" y2="58" stroke="#eceef0" stroke-opacity=".35" stroke-width="1.5"/><line x1="540" y1="96" x2="600" y2="60" stroke="#eceef0" stroke-opacity=".35" stroke-width="1.5"/><line x1="540" y1="96" x2="610" y2="150" stroke="#eceef0" stroke-opacity=".35" stroke-width="1.5"/><line x1="540" y1="96" x2="560" y2="190" stroke="#eceef0" stroke-opacity=".35" stroke-width="1.5"/><line x1="540" y1="96" x2="452" y2="118" stroke="#eceef0" stroke-opacity=".35" stroke-width="1.5"/><path d="M540 96 C540 233 439 263 379 293" fill="none" stroke="#b3122e" stroke-width="2" stroke-dasharray="5 5" class="wire"/><path d="M540 96 C540 273 489 303 429 333" fill="none" stroke="#b3122e" stroke-width="2" stroke-dasharray="5 5" class="wire"/><circle class="pulse" style="animation-delay:0.0s" cx="470" cy="58" r="6" fill="#eceef0"/><circle class="pulse" style="animation-delay:0.5s" cx="600" cy="60" r="6" fill="#eceef0"/><circle class="pulse" style="animation-delay:1.0s" cx="610" cy="150" r="6" fill="#eceef0"/><circle class="pulse" style="animation-delay:1.5s" cx="560" cy="190" r="6" fill="#eceef0"/><circle class="pulse" style="animation-delay:2.0s" cx="452" cy="118" r="6" fill="#eceef0"/><circle cx="540" cy="96" r="30" fill="#b3122e"/><circle cx="540" cy="96" r="30" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="6"/><text x="540" y="101" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-family="Inter Tight,Inter,sans-serif">AI</text><circle cx="379" cy="293" r="8" fill="#fff" stroke="#b3122e" stroke-width="3"/><circle cx="429" cy="333" r="8" fill="#fff" stroke="#b3122e" stroke-width="3"/><text x="430" y="40" fill="#eceef0" fill-opacity=".8" font-size="13" font-weight="600" font-family="Inter,sans-serif">agents</text><g transform="translate(12 62)"><rect x="444" y="318" width="170" height="92" rx="16" fill="#000" fill-opacity=".3" transform="translate(8 10)"/><rect x="444" y="318" width="170" height="92" rx="16" fill="#ffffff"/><circle cx="474" cy="348" r="14" fill="#b3122e"/><path d="M467 348 l5 5 l9 -10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="496" y="344" fill="#16181b" font-size="13" font-weight="700" font-family="Inter,sans-serif">Human sign-off</text><text x="496" y="361" fill="#6c737c" font-size="12" font-family="Inter,sans-serif">PM confirms</text><rect x="462" y="378" width="134" height="8" rx="4" fill="#e3e6e9"/><rect x="462" y="378" width="96" height="8" rx="4" fill="#7b828b"/></g></g></svg>
+
 </div></header>
 
-<section class="band projects" id="projects"><div class="wrap">
+<section class="band" id="projects"><div class="wrap">
  <h2 data-i18n="proj_h">Projects</h2>
  <div class="pcards">
-  <a class="pcard" href="#ai-transition">
+  <a class="pcard main" href="#ai-transition">
    <span class="meta" data-i18n="p1_meta">Reflow S.r.l. · 2026</span>
    <h3 data-i18n="p1_t">AI transition of an O&amp;M project office</h3>
-   <p data-i18n="p1_d">18 shared AI skills, 4 internal web apps and a multi-AI knowledge base, rolled out from the PM office to the technical office.</p>
+   <p data-i18n="p1_d">Shared AI skills, internal web apps and a multi-AI knowledge base, rolled out from the PM office to the technical office.</p>
+   <ul class="plist"><li data-i18n="pl1">Skills shared with every PM and updated automatically</li><li data-i18n="pl2">Four web apps behind one Microsoft sign-in, reading live company data</li><li data-i18n="pl3">A second brain rebuilt every week and read by Claude and Grok</li></ul>
+   <div class="pnums">
+    <div><strong>18</strong><span data-i18n="fig1">company AI skills</span></div>
+    <div><strong>4</strong><span data-i18n="fig2">internal web apps</span></div>
+    <div><strong>2</strong><span data-i18n="fig3">offices onboarded</span></div>
+    <div><strong>1</strong><span data-i18n="fig4">knowledge base, updated weekly</span></div>
+   </div>
    <span class="go" data-i18n="p1_go">Open the case study ↓</span>
   </a>
-  <div class="pcard soon">
-   <span class="meta" data-i18n="p2_meta">Coming next</span>
-   <h3 data-i18n="p2_t">More projects</h3>
-   <p data-i18n="p2_d">This portfolio grows over time: new projects will be added here.</p>
+  <div class="pcard alt">
+   <span class="meta" data-i18n="p3_meta">Healthcare IT · MVS S.r.l. · until Jul 2026</span>
+   <h3 data-i18n="p3_t">RIS/PACS coordination across two hospital radiology departments</h3>
+   <p data-i18n="p3_d">On-site point of reference for a multi-vendor RIS/PACS environment built on GE Healthcare systems: about 50 workstations and 50–60 clinical users on two sites, with roughly 80% of the work spent coordinating vendors and stakeholders. I traced HL7 integration incidents and made responsibilities between vendors explicit, standardised recurring procedures, prepared both sites for the migration to Fujifilm and closed with a documented handover.</p>
   </div>
+  <div class="pcard soon">
+   <span class="meta" data-i18n="p2_meta">Open slot</span>
+   <h3 data-i18n="p2_t">Your next project</h3>
+   <p data-i18n="p2_d">Project management and agentic AI workflows, applied to your team.</p>
+   <div class="cta"><a class="pri" href="https://www.linkedin.com/in/albertonluca99" data-i18n="p2_cta">Get in touch</a></div>
+  </div>
+</div>
+</div></section>
+
+<section class="band tint" id="career"><div class="wrap">
+ <h2 data-i18n="car_h">Career</h2>
+ <div class="tl">
+  <div><b data-i18n="car1_d">Aug 2026 – today</b><span><h3 data-i18n="car1_t">Project Manager, Reflow S.r.l. (ESPE Spa group)</h3><p data-i18n="car1_p">Project management for a multi-site solar and wind O&amp;M portfolio, leading the company's AI transition.</p></span></div>
+  <div><b data-i18n="car2_d">Until Jul 2026</b><span><h3 data-i18n="car2_t">On-Site / IT Field Engineer, Healthcare IT, MVS S.r.l.</h3><p data-i18n="car2_p">On-site support for GE Healthcare RIS/PACS in two hospital radiology departments, preparing the move to Fujifilm.</p></span></div>
  </div>
 </div></section>
 
 <div class="case" id="ai-transition"><div class="wrap">
- <p class="kicker" style="color:#5fd0f2" data-i18n="case_k">Case study 01</p>
- <h2 data-i18n="case_h">AI transition of an O&amp;M project office</h2>
- <p data-i18n="case_d">Ecosystem · Skills · App demos · Second brain · Journey · Principles</p>
+ <div><p class="label" data-i18n="case_k">Case study</p><h2 data-i18n="case_h">AI transition of an O&amp;M project office</h2></div>
+ <div class="chips"><a href="#ecosystem" data-i18n="ch1">Ecosystem</a><a href="#skills" data-i18n="ch2">Skills</a><a href="#apps" data-i18n="ch3">App demos</a><a href="#brain" data-i18n="ch4">Second brain</a><a href="#journey" data-i18n="ch5">Journey</a><a href="#principles" data-i18n="ch6">Principles</a></div>
 </div></div>
 
 <section class="band hero" id="ecosystem"><div class="wrap">
@@ -202,12 +294,6 @@ footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18
   <p class="who" data-i18n="hero_who">Project Manager · Reflow S.r.l. (ESPE Spa group) · solar &amp; wind O&amp;M</p>
   <h2 data-i18n="hero_h">An O&amp;M project office rebuilt around AI agents</h2>
   <p class="lead" data-i18n="hero_lead">Since August 2026 I have been leading the AI transition of a multi-site solar and wind portfolio: company AI skills that run the office's daily procedures, four internal web apps on live company data, and a knowledge base shared by several AIs. Built, maintained and rolled out by me, from the PM office to the technical office.</p>
-  <div class="figs">
-   <div><strong>18</strong><span data-i18n="fig1">company AI skills</span></div>
-   <div><strong>4</strong><span data-i18n="fig2">internal web apps</span></div>
-   <div><strong>2</strong><span data-i18n="fig3">offices onboarded</span></div>
-   <div><strong>1</strong><span data-i18n="fig4">knowledge base, updated weekly</span></div>
-  </div>
  </div>
  <div>
   <svg id="eco" viewBox="0 0 560 440" role="img" aria-label="AI ecosystem diagram"></svg>
@@ -215,7 +301,7 @@ footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18
  </div>
 </div></section>
 
-<section class="band skills" id="skills"><div class="wrap">
+<section class="band tint" id="skills"><div class="wrap">
  <h2 data-i18n="sk_h">18 skills turn the office's procedures into repeatable AI work</h2>
  <p class="lead" data-i18n="sk_lead">Each skill is a written procedure an AI agent follows step by step. I maintain them; every update reaches the whole PM team automatically. Seven of them are now shared with the technical office, with a dedicated mail skill being built for them.</p>
  <div class="flow" id="flow"></div>
@@ -231,7 +317,7 @@ footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18
  <p class="note" data-i18n="apps_note">Interactive demos with fictional data only. The real apps run behind company sign-in.</p>
 </div></section>
 
-<section class="band brain" id="brain"><div class="wrap">
+<section class="band brain green" id="brain"><div class="wrap">
  <svg id="net" viewBox="0 0 520 380" role="img" aria-label="Network of knowledge notes"></svg>
  <div>
   <h2 data-i18n="br_h">A second brain that every AI can read</h2>
@@ -250,17 +336,17 @@ footer a.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18
  <div class="tl" id="tl"></div>
 </div></section>
 
-<section class="band pr" id="principles"><div class="wrap">
+<section class="band tint" id="principles"><div class="wrap">
  <h2 data-i18n="pr_h">Rules that make the agents safe to trust</h2>
  <div class="pgrid">
-  <div><h3 data-i18n="pr1_t">Flag, never guess</h3><p data-i18n="pr1_d">Missing prices, dates or names are reported as open points, not filled in.</p></div>
-  <div><h3 data-i18n="pr2_t">One source of truth</h3><p data-i18n="pr2_d">Procedures live in skills, facts in status documents; each cites the other instead of copying it.</p></div>
-  <div><h3 data-i18n="pr3_t">Human sign-off</h3><p data-i18n="pr3_d">Nothing reaches a client, a supplier or the ERP without the PM's confirmation.</p></div>
-  <div><h3 data-i18n="pr4_t">Backup before write</h3><p data-i18n="pr4_d">Every automated change to a shared file starts from a dated copy.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#b3122e"/><path d="M18 9v11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="18" cy="26" r="2.2" fill="#fff"/></svg><h3 data-i18n="pr1_t">Flag, never guess</h3><p data-i18n="pr1_d">Missing prices, dates or names are reported as open points, not filled in.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><circle cx="18" cy="18" r="6" fill="#eceef0"/></svg><h3 data-i18n="pr2_t">One source of truth</h3><p data-i18n="pr2_d">Procedures live in skills, facts in status documents; each cites the other instead of copying it.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><path d="M11 18.5l5 5 9-11" stroke="#eceef0" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-i18n="pr3_t">Human sign-off</h3><p data-i18n="pr3_d">Nothing reaches a client, a supplier or the ERP without the PM's confirmation.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><rect x="11" y="10" width="11" height="14" rx="2" fill="none" stroke="#eceef0" stroke-width="2.4"/><rect x="15" y="13" width="11" height="14" rx="2" fill="#26292e" stroke="#eceef0" stroke-width="2.4"/></svg><h3 data-i18n="pr4_t">Backup before write</h3><p data-i18n="pr4_d">Every automated change to a shared file starts from a dated copy.</p></div>
  </div>
 </div></section>
 
-<footer class="band" id="contact"><div class="wrap">
+<footer class="band green" id="contact"><div class="wrap">
  <div><h2>Luca Alberton</h2><p data-i18n="ft_d">Project Management · Agentic AI Workflows · Treviso, Italy</p></div>
  <a class="btn" href="https://www.linkedin.com/in/albertonluca99" data-i18n="ft_btn">Connect on LinkedIn</a>
 </div></footer>
@@ -273,17 +359,17 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 const IT={
  nav_about:'Chi sono',nav_projects:'Progetti',nav_ai:'Transizione AI',nav_apps:'Demo app',nav_contact:'Contatti',
- intro_k:'Portfolio',
- intro_lead:'Project Manager. Gestisco progetti e progetto workflow di AI agentica che trasformano le procedure quotidiane di un ufficio in lavoro ripetibile e verificabile. Questa pagina raccoglie il mio lavoro, un progetto alla volta.',
- f1_t:'Project management',f1_d:'Portafoglio O&amp;M fotovoltaico ed eolico multi-sito in Reflow S.r.l. (gruppo ESPE Spa).',
+ intro_role:'Project Manager · Workflow di AI agentica',cta1:'Scopri la transizione AI',
+ ch1:'Ecosistema',ch2:'Skill',ch3:'Demo app',ch4:'Second brain',ch5:'Percorso',ch6:'Principi',
+ intro_lead:'Gestisco progetti e progetto workflow di AI agentica che trasformano le procedure quotidiane di un ufficio in lavoro ripetibile e verificabile. Questa pagina raccoglie il mio lavoro, un progetto alla volta.',
+ f1_t:'Project management',f1_d:'Oggi Project Manager in Reflow S.r.l. (gruppo ESPE Spa).',
  f2_t:'Workflow di AI agentica',f2_d:'Skill di AI, app web interne e basi di conoscenza, costruite e mantenute da me.',
  proj_h:'Progetti',
  p1_meta:'Reflow S.r.l. · 2026',p1_t:'Transizione AI di un ufficio progetti O&amp;M',
- p1_d:'18 skill di AI condivise, 4 app web interne e una base di conoscenza letta da più AI, estese dall’ufficio PM all’ufficio tecnico.',
+ p1_d:'Skill di AI condivise, app web interne e una base di conoscenza letta da più AI, estese dall’ufficio PM all’ufficio tecnico.',
  p1_go:'Apri il caso di studio ↓',
  p2_meta:'Prossimamente',p2_t:'Altri progetti',p2_d:'Questo portfolio cresce nel tempo: i nuovi progetti verranno aggiunti qui.',
- case_k:'Caso di studio 01',case_h:'Transizione AI di un ufficio progetti O&amp;M',
- case_d:'Ecosistema · Skill · Demo app · Second brain · Percorso · Principi',
+ case_k:'Caso di studio',case_h:'Transizione AI di un ufficio progetti O&amp;M',
  hero_who:'Project Manager · Reflow S.r.l. (gruppo ESPE Spa) · O&amp;M fotovoltaico ed eolico',
  hero_h:'Un ufficio progetti O&amp;M ricostruito attorno agli agenti AI',
  hero_lead:'Da agosto 2026 guido la transizione AI di un portafoglio fotovoltaico ed eolico multi-sito: skill di AI aziendali che svolgono le procedure quotidiane dell’ufficio, quattro app web interne sui dati aziendali live e una base di conoscenza condivisa da più AI. Costruito, mantenuto ed esteso da me, dall’ufficio PM all’ufficio tecnico.',
@@ -306,7 +392,12 @@ const IT={
  pr2_t:'Una sola fonte di verità',pr2_d:'Le procedure stanno nelle skill, i fatti nei documenti di stato; ognuno rimanda all’altro invece di copiarlo.',
  pr3_t:'Conferma umana',pr3_d:'Niente arriva a un cliente, a un fornitore o all’ERP senza la conferma del PM.',
  pr4_t:'Backup prima di scrivere',pr4_d:'Ogni modifica automatica a un file condiviso parte da una copia datata.',
- ft_d:'Project Management · Agentic AI Workflows · Treviso, Italia',ft_btn:'Collegati su LinkedIn'
+ ft_d:'Project Management · Agentic AI Workflows · Treviso, Italia',ft_btn:'Collegati su LinkedIn',pl1:'Skill condivise con ogni PM e aggiornate in automatico',pl2:'Quattro app web con un unico accesso Microsoft, sui dati aziendali live',pl3:'Un second brain ricostruito ogni settimana e letto da Claude e Grok',
+ p2_meta:'Spazio libero',p2_t:'Il tuo prossimo progetto',p2_d:'Project management e workflow di AI agentica, applicati al tuo team.',p2_cta:'Mettiamoci in contatto',
+ p3_meta:'Healthcare IT · MVS S.r.l. · fino a lug 2026',p3_t:'Coordinamento RIS/PACS in due radiologie ospedaliere',
+ p3_d:'Punto di riferimento on-site per un ambiente RIS/PACS multi-vendor basato su sistemi GE Healthcare: circa 50 postazioni e 50–60 utenti clinici su due sedi, con circa l’80% del lavoro dedicato al coordinamento tra fornitori e stakeholder. Ho tracciato incidenti sui flussi HL7 rendendo esplicite le responsabilità tra i fornitori, standardizzato le procedure ricorrenti, preparato le due sedi alla migrazione verso Fujifilm e chiuso con un passaggio di consegne documentato.',
+ car_h:'Percorso',car1_d:'Ago 2026 – oggi',car1_t:'Project Manager, Reflow S.r.l. (gruppo ESPE Spa)',car1_p:'Project management per un portafoglio O&amp;M fotovoltaico ed eolico multi-sito, alla guida della transizione AI dell’azienda.',
+ car2_d:'Fino a lug 2026',car2_t:'On-Site / IT Field Engineer, Healthcare IT, MVS S.r.l.',car2_p:'Supporto on-site per RIS/PACS GE Healthcare in due radiologie ospedaliere, in preparazione al passaggio a Fujifilm.'
 };
 const EN={};
 document.querySelectorAll('[data-i18n]').forEach(el=>EN[el.dataset.i18n]=el.innerHTML);
@@ -315,12 +406,12 @@ const L=(en,it)=>lang==='it'?it:en;
 
 
 const nodes=[
- {id:'pm',x:280,y:220,r:58,t:['PM office','Ufficio PM'],c:'var(--deep)',h:['The PM office','L’ufficio PM'],d:['Four project managers running a multi-site solar and wind O&M portfolio. The ecosystem started here and grows outward.','Quattro project manager che gestiscono un portafoglio O&M fotovoltaico ed eolico multi-sito. L’ecosistema è nato qui e cresce verso l’esterno.']},
- {id:'sk',x:110,y:95,r:44,t:['18 skills','18 skill'],c:'#0b7ea3',h:['Company AI skills','Skill di AI aziendali'],d:['Written procedures for mail, tickets, quotes, work orders, reports, calibrations and archive. Shared automatically with every PM.','Procedure scritte per mail, ticket, preventivi, ordini, report, tarature e archivio. Condivise in automatico con ogni PM.']},
- {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#ff2e7e',h:['Internal web apps','App web interne'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, data read live from SharePoint.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati letti live da SharePoint.']},
+ {id:'pm',x:280,y:220,r:58,t:['PM office','Ufficio PM'],c:'#26292e',h:['The PM office','L’ufficio PM'],d:['Four project managers running a multi-site solar and wind O&M portfolio. The ecosystem started here and grows outward.','Quattro project manager che gestiscono un portafoglio O&M fotovoltaico ed eolico multi-sito. L’ecosistema è nato qui e cresce verso l’esterno.']},
+ {id:'sk',x:110,y:95,r:44,t:['18 skills','18 skill'],c:'#4a5058',h:['Company AI skills','Skill di AI aziendali'],d:['Written procedures for mail, tickets, quotes, work orders, reports, calibrations and archive. Shared automatically with every PM.','Procedure scritte per mail, ticket, preventivi, ordini, report, tarature e archivio. Condivise in automatico con ogni PM.']},
+ {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal web apps','App web interne'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, data read live from SharePoint.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati letti live da SharePoint.']},
  {id:'br',x:455,y:350,r:44,t:['2nd brain','2nd brain'],c:'#2b9e6b',h:['Second brain','Second brain'],d:['An Obsidian wiki rebuilt every Friday by a scheduled agent, read by Claude and Grok.','Una wiki Obsidian ricostruita ogni venerdì da un agente programmato, letta da Claude e Grok.']},
- {id:'ut',x:110,y:350,r:44,t:['Tech office','Uff. tecnico'],c:'#6b7c85',h:['Technical office','Ufficio tecnico'],d:['Second office onboarded: seven skills shared, training held by me, a dedicated mail skill being built.','Secondo ufficio coinvolto: sette skill condivise, formazione tenuta da me, una skill mail dedicata in costruzione.']},
- {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#3d5a66',h:['Company systems','Sistemi aziendali'],d:['SharePoint archive, Outlook and Teams, ticketing platform and ERP. Agents read them; writing needs the PM’s sign-off.','Archivio SharePoint, Outlook e Teams, piattaforma di ticketing ed ERP. Gli agenti li leggono; per scrivere serve la conferma del PM.']}
+ {id:'ut',x:110,y:350,r:44,t:['Tech office','Uff. tecnico'],c:'#6c737c',h:['Technical office','Ufficio tecnico'],d:['Second office onboarded: seven skills shared, training held by me, a dedicated mail skill being built.','Secondo ufficio coinvolto: sette skill condivise, formazione tenuta da me, una skill mail dedicata in costruzione.']},
+ {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#9aa1a9',h:['Company systems','Sistemi aziendali'],d:['SharePoint archive, Outlook and Teams, ticketing platform and ERP. Agents read them; writing needs the PM’s sign-off.','Archivio SharePoint, Outlook e Teams, piattaforma di ticketing ed ERP. Gli agenti li leggono; per scrivere serve la conferma del PM.']}
 ];
 let ecoSel=null;
 const drawEco=()=>{
@@ -454,7 +545,7 @@ const status=()=>{
 const drawApp=()=>{
  const a=apps[cur];
  $('#tabs').innerHTML=Object.entries(apps).map(([k,x])=>`<button role="tab" data-k="${k}" aria-selected="${k===cur}">${x.n}</button>`).join('');
- $('#appview').innerHTML=`<div class="app"><div class="desc"><h3>${esc(L(...a.h))}</h3><p>${esc(L(...a.d))}</p><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul></div><div class="dev"><div class="bar"><i></i>${a.n}<small>${L('demo · fictional data','demo · dati fittizi')}</small></div><div class="body" id="ab">${demo(cur)}</div></div></div>`;
+ $('#appview').innerHTML=`<div class="app"><div class="desc"><h3>${esc(L(...a.h))}</h3><p>${esc(L(...a.d))}</p><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul></div><div class="dev"><div class="bar"><i></i><i></i><i></i><b>${a.n}</b><small>${L('demo · fictional data','demo · dati fittizi')}</small></div><div class="body" id="ab">${demo(cur)}</div></div></div>`;
 };
 const redraw=()=>{$('#ab').innerHTML=demo(cur)};
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.k;drawApp()}});
@@ -477,13 +568,13 @@ $('#appview').addEventListener('input',e=>{if(e.target.id==='thr'){thr=+e.target
 
 const drawNet=()=>{
  let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
- const groups=[[['Clients','Clienti'],'#5fd0f2'],[['Plants','Impianti'],'#2b9e6b'],[['Activities','Attività'],'#ff2e7e'],[['People','Persone'],'#e6f4f8']];
+ const groups=[[['Clients','Clienti'],'#7fd0e0'],[['Plants','Impianti'],'#2b9e6b'],[['Activities','Attività'],'#b3122e'],[['People','Persone'],'#eceef0']];
  const pts=Array.from({length:46},(_,i)=>({x:30+rnd()*460,y:30+rnd()*320,g:i%4}));
  const hubs=groups.map((g,i)=>({x:[130,390,140,380][i],y:[110,100,280,290][i],g:i,h:1}));
  let edges='';
- pts.forEach((p,i)=>{const h=hubs[p.g];edges+=`<line x1="${h.x}" y1="${h.y}" x2="${p.x}" y2="${p.y}" stroke="#1d4c5e" stroke-width="1"/>`;const q=pts[(i*7+3)%pts.length];if((i%3)===0)edges+=`<line x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}" stroke="#1d4c5e" stroke-width="1" opacity=".7"/>`});
- hubs.forEach((h,i)=>{const o=hubs[(i+1)%4];edges+=`<line x1="${h.x}" y1="${h.y}" x2="${o.x}" y2="${o.y}" stroke="#5fd0f2" stroke-width="1.5" opacity=".5"/>`});
- $('#net').innerHTML=edges+hubs.concat(pts).map(p=>p.h?`<circle cx="${p.x}" cy="${p.y}" r="22" fill="${groups[p.g][1]}"/><text x="${p.x}" y="${p.y+42}" text-anchor="middle" fill="#e6f4f8" font-size="14" font-weight="600" font-family="Inter,sans-serif">${L(...groups[p.g][0])}</text>`:`<circle cx="${p.x}" cy="${p.y}" r="${3+rnd()*4}" fill="${groups[p.g][1]}" opacity=".85"/>`).join('');
+ pts.forEach((p,i)=>{const h=hubs[p.g];edges+=`<line x1="${h.x}" y1="${h.y}" x2="${p.x}" y2="${p.y}" stroke="#ffffff30" stroke-width="1"/>`;const q=pts[(i*7+3)%pts.length];if((i%3)===0)edges+=`<line x1="${p.x}" y1="${p.y}" x2="${q.x}" y2="${q.y}" stroke="#ffffff30" stroke-width="1" opacity=".7"/>`});
+ hubs.forEach((h,i)=>{const o=hubs[(i+1)%4];edges+=`<line x1="${h.x}" y1="${h.y}" x2="${o.x}" y2="${o.y}" stroke="#eceef0" stroke-width="1.5" opacity=".5"/>`});
+ $('#net').innerHTML=edges+hubs.concat(pts).map(p=>p.h?`<circle cx="${p.x}" cy="${p.y}" r="22" fill="${groups[p.g][1]}"/><text x="${p.x}" y="${p.y+42}" text-anchor="middle" fill="#eceef0" font-size="14" font-weight="600" font-family="Inter,sans-serif">${L(...groups[p.g][0])}</text>`:`<circle cx="${p.x}" cy="${p.y}" r="${3+rnd()*4}" fill="${groups[p.g][1]}" opacity=".85"/>`).join('');
 };
 
 
@@ -501,7 +592,7 @@ const drawTl=()=>{$('#tl').innerHTML=tl.map(t=>`<div><b>${L(...t[0])}</b><span><
 const setLang=l=>{
  lang=l==='it'?'it':'en';
  document.documentElement.lang=lang;
- document.title=lang==='it'?'Luca Alberton · Portfolio':'Luca Alberton · Portfolio';
+ 
  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=(lang==='it'&&IT[k])?IT[k]:EN[k]});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
  drawEco();drawSk();drawApp();drawNet();drawTl();
