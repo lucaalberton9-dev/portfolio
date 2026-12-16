@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Luca Alberton portfolio</title>
+<title>Portfolio Luca Alberton</title>
 <meta name="claude:search" content="Personal portfolio of a project manager working on agentic AI workflows. Graphite and red poster-style hero with an illustrated project plan wired to AI agents and a human sign-off, a projects section and a first case study with interactive app demos on fictional data. Also known as resume site, case study page.">
 <meta name="description" content="Portfolio of Luca Alberton, Project Manager: project management and agentic AI workflows. First case study: the AI transition of a solar and wind O&M project office, with interactive demos on fictional data.">
 <meta property="og:type" content="website">
@@ -99,8 +99,8 @@ nav a{text-decoration:none;font-size:14px;opacity:.8;white-space:nowrap}nav a:ho
 .case p{margin:0;color:#fff}
 .case nav{all:unset}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chips a{font-size:14px;font-weight:600;text-decoration:none;border:1px solid #ffffff80;border-radius:999px;padding:8px 14px}
-.chips a:hover{background:#fff;color:var(--coral)}
+.chips a{font-size:14px;font-weight:600;text-decoration:none;background:var(--g);color:#fff;border:1px solid var(--g);border-radius:999px;padding:8px 14px}
+.chips a:hover{background:var(--g2);border-color:var(--g2);color:#fff}
 
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
 .who{font-weight:600;color:var(--coral);margin:0 0 14px}
@@ -232,6 +232,7 @@ footer a.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 22
 .plist{list-style:none;margin:26px 0 0;padding:0}
 .plist li{border-top:1px solid #ffffff2a;padding:14px 0;font-family:"Instrument Serif",Georgia,serif;font-size:clamp(22px,2vw,28px);line-height:1.2;color:#fff}
 .plist li:last-child{border-bottom:1px solid #ffffff2a}
+.pcard.alt .plist li{color:var(--ink);border-color:var(--line)}
 .case{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .intro h1,nav b,footer h2{font-family:Michroma,Inter,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.02em}
 nav b{font-size:14px}
@@ -301,6 +302,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 .link.lko span{color:#b3122e;font-weight:600}.link.lok span{color:#2b9e6b}
 .verdict2{margin-top:12px;background:var(--card);border-radius:12px;padding:10px 12px;font-size:14px;border:1px solid var(--line)}
 .verdict2 b{color:var(--coral)}
+.pcard .sub{text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600}.pcard.alt .plist{margin-top:14px}.pcard.alt .plist li{color:var(--ink);border-color:var(--line);font-size:20px;padding:10px 0}.pcard.alt .plist li:last-child{border-bottom:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -312,10 +314,10 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <div>
   <h1 aria-label="Luca Alberton portfolio">Portfolio</h1>
   <p class="role" data-i18n="intro_role">Project Manager · Agentic AI workflows</p>
-  <p class="lead" data-i18n="intro_lead">I run projects and build agentic AI workflows that turn daily procedures into repeatable, verified work.</p>
+  <p class="lead" data-i18n="intro_lead">Running projects, understanding workflows and building agentic infrastructures that turn daily procedures into repeatable, verified work.</p>
   <div class="cta"><a class="pri" href="#ai-transition" data-i18n="cta1">See the AI transition</a><a class="sec" href="https://www.linkedin.com/in/albertonluca99">LinkedIn</a></div>
   <div class="focus">
-   <div><b data-i18n="f1_t">Project management</b><span data-i18n="f1_d">Project Manager at Reflow S.r.l. (ESPE Spa group).</span></div>
+   <div><b data-i18n="f1_t">Project management</b><span data-i18n="f1_d">Project Manager.</span></div>
    <div><b data-i18n="f2_t">Agentic AI workflows</b><span data-i18n="f2_d">AI skills, web apps and knowledge bases I build and run.</span></div>
   </div>
  </div>
@@ -336,25 +338,24 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
    <span class="meta" data-i18n="p1_meta">Reflow S.r.l. · 2026</span>
    <h3 data-i18n="p1_t">AI transition of an O&amp;M project office</h3>
    <p data-i18n="p1_d">AI skills, web apps and a shared knowledge base: born in the PM office, now used company-wide.</p>
-   <ul class="plist"><li data-i18n="pl1">Skills shared by every PM, updated automatically</li><li data-i18n="pl2">Four web apps, one Microsoft sign-in, live data</li><li data-i18n="pl3">A second brain rebuilt weekly for Claude and Grok</li><li data-i18n="pl4">Brought a new work culture to the company</li></ul>
+   <ul class="plist"><li data-i18n="pl1">Skills shared with the staff, centralized updates</li><li data-i18n="pl2">Four internal web apps, solving problems, smoothing processes</li><li data-i18n="pl3">A second brain automatically updated as the company grows</li><li data-i18n="pl4">A new work culture</li></ul>
    <div class="pnums">
     <div><strong>18</strong><span data-i18n="fig1">company AI skills</span></div>
     <div><strong>4</strong><span data-i18n="fig2">internal web apps</span></div>
-    <div><strong>2</strong><span data-i18n="fig3">offices onboarded</span></div>
-    <div><strong>1</strong><span data-i18n="fig4">knowledge base, updated weekly</span></div>
+    <div><strong>2</strong><span data-i18n="fig3">offices onboarded, and counting</span></div>
+    <div><strong>1</strong><span data-i18n="fig4">knowledge base, constantly updated</span></div>
    </div>
    <span class="go" data-i18n="p1_go">Open the case study ↓</span>
   </a>
   <div class="pcard alt">
    <span class="meta" data-i18n="p3_meta">Healthcare IT · MVS S.r.l. · 2024 – 2026</span>
-   <h3 data-i18n="p3_t">RIS/PACS coordination across two hospital radiology departments</h3>
-   <p data-i18n="p3_d">On-site reference for a multi-vendor GE Healthcare RIS/PACS setup in two radiology departments, through to the Fujifilm migration. When an exam went missing, I traced the HL7 flow to the hop that broke and the vendor who owned it. Try it:</p>
-   <div class="trace" id="trace"></div>
+   <h3 data-i18n="p3_t">RIS/PACS coordination across two radiology departments</h3>
+   <p data-i18n="p3_d">Radiology systems through a software rollout between two industry giants.</p>
+   <ul class="plist"><li data-i18n="p3_1">On-site reference for a multi-vendor GE Healthcare RIS/PACS setup</li><li data-i18n="p3_2">Two radiology departments, through to a brand new radiology software (Fujifilm)</li><li data-i18n="p3_3">When data got lost between systems, found where it broke and which vendor had to fix it</li></ul>
   </div>
   <div class="pcard soon">
-   <span class="meta" data-i18n="p2_meta">Open slot</span>
-   <h3 data-i18n="p2_t">Your next project</h3>
-   <p data-i18n="p2_d">Project management and agentic AI, applied to your team.</p>
+   <h3 data-i18n="p2_t">The Next Project</h3>
+   <p data-i18n="p2_d">Future's waiting.</p>
    <div class="cta"><a class="pri" href="https://www.linkedin.com/in/albertonluca99" data-i18n="p2_cta">Let's talk</a></div>
   </div>
 </div>
@@ -364,7 +365,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <h2 data-i18n="car_h">Career</h2>
  <div class="tl">
   <div><b data-i18n="car1_d">2026 – today</b><span><h3 data-i18n="car1_t">Project Manager, Reflow S.r.l. (ESPE Spa group)</h3><p data-i18n="car1_p">Multi-site solar and wind O&amp;M portfolio; leading the company's AI transition.</p></span></div>
-  <div><b data-i18n="car2_d">2024 – 2026</b><span><h3 data-i18n="car2_t">On-Site / IT Field Engineer, Healthcare IT, MVS S.r.l.</h3><p data-i18n="car2_p">GE Healthcare RIS/PACS in two hospital radiology departments, up to the migration to Fujifilm.</p></span></div>
+  <div><b data-i18n="car2_d">2024 – 2026</b><span><h3 data-i18n="car2_t">On-Site / IT Field Engineer, Healthcare IT, MVS S.r.l.</h3><p data-i18n="car2_p">GE Healthcare RIS/PACS in two radiology departments, up to the migration to a brand new radiology software (Fujifilm).</p></span></div>
  </div>
 </div></section>
 
@@ -375,9 +376,9 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 
 <section class="band hero" id="ecosystem"><div class="wrap">
  <div>
-  <p class="who" data-i18n="hero_who">Project Manager · Reflow S.r.l. (ESPE Spa group) · solar &amp; wind O&amp;M</p>
+  <p class="who" data-i18n="hero_who">Project Manager · Renewable energy · solar &amp; wind O&amp;M</p>
   <h2 data-i18n="hero_h">An O&amp;M project office rebuilt around AI agents</h2>
-  <p class="lead" data-i18n="hero_lead">Since 2026 I have led the AI transition of a solar and wind O&amp;M office: 18 AI skills, four web apps on live data and a knowledge base shared by several AIs. Built and run by me, now used company-wide.</p>
+  <p class="lead" data-i18n="hero_lead">Leading the AI transition of a solar and wind O&amp;M office: 18 AI skills, four web apps on live data and a knowledge base shared by several AIs. Built and run by yours truly, now used company-wide.</p>
  </div>
  <div>
   <svg id="eco" viewBox="0 0 560 440" role="img" aria-label="AI ecosystem diagram"></svg>
@@ -389,7 +390,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <h2 data-i18n="sk_h">18 skills turn procedures into repeatable AI work</h2>
  <p class="lead" data-i18n="sk_lead">A skill is a written procedure an AI agent follows step by step. One update reaches every PM; seven skills also serve the technical office.</p>
  <div class="flow" id="flow"></div>
- <div class="filt" id="filt"><button aria-pressed="true" data-f="all" data-i18n="filt_all">All 18</button><button aria-pressed="false" data-f="ut" data-i18n="filt_ut">Shared with technical office</button></div>
+ <div class="filt" id="filt"><button aria-pressed="false" data-f="all" data-i18n="filt_all">Project management office · 18</button><button aria-pressed="false" data-f="ut" data-i18n="filt_ut">Technical office · 7</button></div>
  <div class="sgrid" id="sgrid"></div>
 </div></section>
 
@@ -405,12 +406,12 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <svg id="net" viewBox="0 0 520 380" role="img" aria-label="Network of knowledge notes"></svg>
  <div>
   <h2 data-i18n="br_h">A second brain that every AI can read</h2>
-  <p class="lead" data-i18n="br_lead">An Obsidian vault rebuilt every Friday by a scheduled agent. The AIs only read it and drop new notes in an inbox, so it never drifts.</p>
+  <p class="lead" data-i18n="br_lead">An Obsidian vault updated as the company progresses, by a scheduled agent. The AIs only read it and drop new notes in an inbox, so it never drifts.</p>
   <div class="pipe">
    <div><b data-i18n="br1_t">Sources</b><span data-i18n="br1_d">Mail, Teams, ticketing, ERP, project files: read-only</span></div>
-   <div><b data-i18n="br2_t">Weekly run</b><span data-i18n="br2_d">One scheduled agent, backup before every write</span></div>
-   <div><b data-i18n="br3_t">Wiki</b><span data-i18n="br3_d">Clients, plants, activities and people, as a graph</span></div>
-   <div><b data-i18n="br4_t">Readers</b><span data-i18n="br4_d">Claude (work and personal accounts) and Grok</span></div>
+   <div><b data-i18n="br2_t">Raw</b><span data-i18n="br2_d">The inbox: AIs drop new notes here, never edited</span></div>
+   <div><b data-i18n="br3_t">Wiki</b><span data-i18n="br3_d">Only the weekly agent writes it, with a backup first</span></div>
+   <div><b data-i18n="br4_t">Output</b><span data-i18n="br4_d">Answers and drafts from Claude and Grok, reading the wiki</span></div>
   </div>
  </div>
 </div></section>
@@ -424,8 +425,8 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <h2 data-i18n="pr_h">Four rules that make agents trustworthy</h2>
  <div class="pgrid">
   <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#b3122e"/><path d="M18 9v11" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/><circle cx="18" cy="26" r="2.2" fill="#fff"/></svg><h3 data-i18n="pr1_t">Flag, never guess</h3><p data-i18n="pr1_d">Missing a price, date or name? It becomes an open point, never a guess.</p></div>
-  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><circle cx="18" cy="18" r="6" fill="#eceef0"/></svg><h3 data-i18n="pr2_t">One source of truth</h3><p data-i18n="pr2_d">Procedures in skills, facts in status docs. Linked, never copied.</p></div>
-  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><path d="M11 18.5l5 5 9-11" stroke="#eceef0" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-i18n="pr3_t">Human sign-off</h3><p data-i18n="pr3_d">Nothing reaches a client, a supplier or the ERP without the PM's OK.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><circle cx="18" cy="18" r="6" fill="#eceef0"/></svg><h3 data-i18n="pr2_t">One source of truth</h3><p data-i18n="pr2_d">Procedures in skills, facts in status docs, updated in real time.</p></div>
+  <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><path d="M11 18.5l5 5 9-11" stroke="#eceef0" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3 data-i18n="pr3_t">Human sign-off</h3><p data-i18n="pr3_d">Nothing reaches a client, a supplier or the ERP without human approval.</p></div>
   <div><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16" fill="#26292e"/><rect x="11" y="10" width="11" height="14" rx="2" fill="none" stroke="#eceef0" stroke-width="2.4"/><rect x="15" y="13" width="11" height="14" rx="2" fill="#26292e" stroke="#eceef0" stroke-width="2.4"/></svg><h3 data-i18n="pr4_t">Backup before write</h3><p data-i18n="pr4_d">Every automated change starts from a dated copy.</p></div>
  </div>
 </div></section>
@@ -455,9 +456,9 @@ const IT={
  ch4:'Second brain',
  ch5:'Percorso',
  ch6:'Principi',
- intro_lead:'Gestisco progetti e costruisco workflow di AI agentica che trasformano le procedure quotidiane in lavoro ripetibile e verificato.',
+ intro_lead:'Gestisco progetti, comprendo i workflow e costruisco infrastrutture agentiche che trasformano le procedure quotidiane in lavoro ripetibile e verificato.',
  f1_t:'Project management',
- f1_d:'Project Manager in Reflow S.r.l. (gruppo ESPE Spa).',
+ f1_d:'Project Manager.',
  f2_t:'Workflow di AI agentica',
  f2_d:'Skill di AI, app web e basi di conoscenza che costruisco e gestisco.',
  proj_h:'Progetti',
@@ -465,62 +466,64 @@ const IT={
  p1_t:'Transizione AI di un ufficio progetti O&amp;M',
  p1_d:'Skill di AI, app web e una base di conoscenza condivisa: nate nell’ufficio PM, oggi usate in tutta l’azienda.',
  p1_go:'Apri il caso di studio ↓',
- p2_meta:'Spazio libero',
- p2_t:'Il tuo prossimo progetto',
- p2_d:'Project management e AI agentica, applicati al tuo team.',
+ p2_t:'Il prossimo progetto',
+ p2_d:'Il futuro ti aspetta.',
  case_k:'Caso di studio',
  case_h:'Transizione AI di un ufficio progetti O&amp;M',
- hero_who:'Project Manager · Reflow S.r.l. (gruppo ESPE Spa) · O&amp;M fotovoltaico ed eolico',
+ hero_who:'Project Manager · Energie rinnovabili · O&amp;M fotovoltaico ed eolico',
  hero_h:'Un ufficio progetti O&amp;M ricostruito attorno agli agenti AI',
- hero_lead:'Dal 2026 guido la transizione AI di un ufficio O&amp;M fotovoltaico ed eolico: 18 skill di AI, quattro app web su dati live e una base di conoscenza condivisa da più AI. Costruito e gestito da me, oggi usato in tutta l’azienda.',
+ hero_lead:'Alla guida della transizione AI di un ufficio O&amp;M fotovoltaico ed eolico: 18 skill di AI, quattro app web su dati live e una base di conoscenza condivisa da più AI. Costruito e gestito dal sottoscritto, oggi usato in tutta l’azienda.',
  fig1:'skill di AI aziendali',
  fig2:'app web interne',
- fig3:'uffici coinvolti',
- fig4:'base di conoscenza, aggiornata ogni settimana',
+ fig3:'uffici coinvolti, e non finisce qui',
+ fig4:'base di conoscenza, sempre aggiornata',
  sk_h:'18 skill trasformano le procedure in lavoro AI ripetibile',
  sk_lead:'Una skill è una procedura scritta che un agente AI segue passo per passo. Un aggiornamento arriva a ogni PM; sette skill servono anche l’ufficio tecnico.',
- filt_all:'Tutte e 18',
- filt_ut:'Condivise con l’ufficio tecnico',
+ filt_all:'Project management office · 18',
+ filt_ut:'Ufficio tecnico · 7',
  apps_h:'Quattro app web, i dati aziendali live in un solo posto',
  apps_lead:'Un accesso Microsoft, dati letti direttamente da SharePoint, nessuna copia. Qui sotto le app vere, con dati inventati: provale.',
  apps_note:'Demo su dati fittizi. Le app reali sono dietro l’accesso aziendale.',
  br_h:'Un second brain che ogni AI può leggere',
- br_lead:'Un vault Obsidian ricostruito ogni venerdì da un agente programmato. Le AI lo leggono soltanto e lasciano le note nuove in ingresso: così resta coerente.',
+ br_lead:'Un vault Obsidian aggiornato man mano che l’azienda procede, da un agente programmato. Le AI lo leggono soltanto e lasciano le note nuove in ingresso: così resta coerente.',
  br1_t:'Fonti',
  br1_d:'Mail, Teams, ticketing, ERP, file di progetto: sola lettura',
- br2_t:'Giro settimanale',
- br2_d:'Un agente programmato, backup prima di ogni scrittura',
+ br2_t:'Raw',
+ br2_d:'La posta in ingresso: le AI lasciano qui le note nuove, mai modificate',
  br3_t:'Wiki',
- br3_d:'Clienti, impianti, attività e persone, in un grafo',
- br4_t:'Lettori',
- br4_d:'Claude (account aziendale e personale) e Grok',
+ br3_d:'Lo scrive solo l’agente settimanale, con backup prima',
+ br4_t:'Output',
+ br4_d:'Risposte e bozze di Claude e Grok, leggendo la wiki',
  tl_h:'Dalla cassetta degli attrezzi di un PM a infrastruttura aziendale in cinque mesi',
  pr_h:'Quattro regole per agenti affidabili',
  pr1_t:'Segnala, non indovinare',
  pr1_d:'Manca un prezzo, una data, un nome? Diventa un punto aperto, mai un’ipotesi.',
  pr2_t:'Una sola fonte di verità',
- pr2_d:'Procedure nelle skill, fatti nei documenti di stato. Collegati, mai copiati.',
+ pr2_d:'Procedure nelle skill, fatti nei documenti di stato, aggiornati in tempo reale.',
  pr3_t:'Conferma umana',
- pr3_d:'Niente arriva a cliente, fornitore o ERP senza l’ok del PM.',
+ pr3_d:'Niente arriva a cliente, fornitore o ERP senza approvazione umana.',
  pr4_t:'Backup prima di scrivere',
  pr4_d:'Ogni modifica automatica parte da una copia datata.',
  ft_d:'Project Management · Agentic AI Workflows · Treviso, Italia',
  ft_btn:'Collegati su LinkedIn',
- pl1:'Skill condivise da tutti i PM, aggiornate in automatico',
- pl2:'Quattro app web, un accesso Microsoft, dati live',
- pl3:'Un second brain ricostruito ogni settimana per Claude e Grok',
- pl4:'Portata in azienda una nuova cultura del lavoro',
+ pl1:'Skill condivise con lo staff, aggiornamenti centralizzati',
+ pl2:'Quattro app web interne, per risolvere problemi e semplificare i processi',
+ pl3:'Un second brain aggiornato in automatico mentre l’azienda cresce',
+ pl4:'Una nuova cultura del lavoro',
  p2_cta:'Parliamone',
  p3_meta:'Healthcare IT · MVS S.r.l. · 2024 – 2026',
- p3_t:'Coordinamento RIS/PACS in due radiologie ospedaliere',
- p3_d:'Riferimento on-site per un ambiente RIS/PACS GE Healthcare multi-vendor in due radiologie, fino alla migrazione a Fujifilm. Quando un esame spariva, seguivo il flusso HL7 fino al passaggio rotto e al fornitore responsabile. Provalo:',
+ p3_t:'Coordinamento RIS/PACS in due radiologie',
+ p3_d:'Sistemi di radiologia durante il passaggio di software tra due big del settore.',
+ p3_1:'Riferimento on-site per un ambiente RIS/PACS GE Healthcare multi-vendor',
+ p3_2:'Due radiologie, fino a un nuovissimo software di radiologia (Fujifilm)',
+ p3_3:'Dati persi tra i sistemi: individuato il punto del guasto e il fornitore a cui spettava risolverlo',
  car_h:'Percorso',
  car1_d:'2026 – oggi',
  car1_t:'Project Manager, Reflow S.r.l. (gruppo ESPE Spa)',
  car1_p:'Portafoglio O&amp;M fotovoltaico ed eolico multi-sito; alla guida della transizione AI aziendale.',
  car2_d:'2024 – 2026',
  car2_t:'On-Site / IT Field Engineer, Healthcare IT, MVS S.r.l.',
- car2_p:'RIS/PACS GE Healthcare in due radiologie ospedaliere, fino alla migrazione a Fujifilm.'
+ car2_p:'RIS/PACS GE Healthcare in due radiologie, fino alla migrazione a un nuovissimo software di radiologia (Fujifilm).'
 };
 const EN={};
 document.querySelectorAll('[data-i18n]').forEach(el=>EN[el.dataset.i18n]=el.innerHTML);
@@ -531,10 +534,10 @@ const L=(en,it)=>lang==='it'?it:en;
 const nodes=[
  {id:'pm',x:280,y:220,r:58,t:['PM office','Ufficio PM'],c:'#26292e',h:['The PM office','L’ufficio PM'],d:['Four PMs running a multi-site solar and wind O&M portfolio. Everything started here.','Quattro PM su un portafoglio O&M fotovoltaico ed eolico multi-sito. Tutto è nato qui.']},
  {id:'sk',x:110,y:95,r:44,t:['18 skills','18 skill'],c:'#4a5058',h:['Company AI skills','Skill di AI aziendali'],d:['Procedures for mail, tickets, quotes, orders, reports, calibrations and archive, shared with every PM.','Procedure per mail, ticket, preventivi, ordini, report, tarature e archivio, condivise con ogni PM.']},
- {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal web apps','App web interne'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, data read live from SharePoint.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati letti live da SharePoint.']},
+ {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal ad hoc apps','App interne su misura'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, data read live from SharePoint.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati letti live da SharePoint.']},
  {id:'br',x:455,y:350,r:44,t:['2nd brain','2nd brain'],c:'#2b9e6b',h:['Second brain','Second brain'],d:['An Obsidian wiki rebuilt every Friday by a scheduled agent, read by Claude and Grok.','Una wiki Obsidian ricostruita ogni venerdì da un agente programmato, letta da Claude e Grok.']},
  {id:'ut',x:110,y:350,r:44,t:['Tech office','Uff. tecnico'],c:'#6c737c',h:['Technical office','Ufficio tecnico'],d:['Second office on board: seven shared skills, training by me, a mail skill on the way.','Secondo ufficio coinvolto: sette skill condivise, formazione tenuta da me, una skill mail in arrivo.']},
- {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#9aa1a9',h:['Company systems','Sistemi aziendali'],d:['SharePoint, Outlook, Teams, ticketing and ERP. Agents read; writing needs the PM’s OK.','SharePoint, Outlook, Teams, ticketing ed ERP. Gli agenti leggono; per scrivere serve l’ok del PM.']}
+ {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#9aa1a9',h:['Company systems','Sistemi aziendali'],d:['SharePoint, Outlook, Teams, ticketing and ERP. Agents read; writing needs human approval.','SharePoint, Outlook, Teams, ticketing ed ERP. Gli agenti leggono; per scrivere serve l’approvazione umana.']}
 ];
 let ecoSel=null;
 const drawEco=()=>{
@@ -570,14 +573,16 @@ const skills=[
  ['pv',['Understanding PV','Capire il fotovoltaico'],['Plain-language glossary of solar plant concepts.','Glossario in parole semplici dei concetti di un impianto FV.'],'report']
 ];
 const UT=['mst','rep','thr','arc','map','drw','pv'];
-let st='all',fl='all';
+let st='all',fl='';
 const drawSk=()=>{
+ $('#flow').style.display=fl?'':'none';
+ if(!fl){$('#sgrid').innerHTML=`<p class="note">${L('Pick an office to see its skills.','Scegli un ufficio per vedere le sue skill.')}</p>`;return}
  $('#flow').innerHTML=steps.map(s=>`<button class="step" data-s="${s[0]}" aria-pressed="${s[0]===st}"><b>${esc(L(...s[1]))}</b><span>${esc(L(...s[2]))}</span></button>`).join('');
- const list=skills.filter(k=>(st==='all'||k[3]===st)&&(fl==='all'||UT.includes(k[0])));
+ const list=skills.filter(k=>(st==='all'||k[3]===st)&&(fl!=='ut'||UT.includes(k[0])));
  $('#sgrid').innerHTML=list.map(k=>`<div class="sk"><h3>${esc(L(...k[1]))}</h3><p>${esc(L(...k[2]))}</p><span class="tag">${esc(L(...steps.find(s=>s[0]===k[3])[1]))}</span>${UT.includes(k[0])?`<span class="tag ut">${L('Technical office','Ufficio tecnico')}</span>`:''}</div>`).join('')||`<p class="note">${L('No skill in this step for the technical office.','Nessuna skill di questo passo per l’ufficio tecnico.')}</p>`;
 };
 $('#flow').addEventListener('click',e=>{const b=e.target.closest('.step');if(b){st=st===b.dataset.s?'all':b.dataset.s;drawSk()}});
-$('#filt').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fl=b.dataset.f;$('#filt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawSk()}});
+$('#filt').addEventListener('click',e=>{const b=e.target.closest('button');if(b){fl=fl===b.dataset.f?'':b.dataset.f;$('#filt').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',fl!==''&&x.dataset.f===fl));drawSk()}});
 
 
 const apps={
@@ -611,11 +616,11 @@ const tl=[
  [['2026','2026'],['First skills in the PM office','Le prime skill nell’ufficio PM'],['Daily O&M procedures written as AI skills: quotes, reports, archive.','Le procedure O&M quotidiane scritte come skill di AI: preventivi, report, archivio.']],
  [['2026','2026'],['Shared with the whole PM team','Condivise con tutto il team PM'],['One maintainer, automatic updates for every PM.','Un solo manutentore, aggiornamenti automatici per ogni PM.']],
  [['2026','2026'],['Technical office onboarded','Coinvolto l’ufficio tecnico'],['Seven skills shared, training by me, a mail skill on the way.','Sette skill condivise, formazione tenuta da me, una skill mail in arrivo.']],
- [['2026','2026'],['Four internal apps','Quattro app interne'],['PLANNER, iMAPS, ORBIT and STATUS, built on GitHub Pages.','PLANNER, iMAPS, ORBIT e STATUS, costruite su GitHub Pages.']],
+ [['2026','2026'],['Four internal apps','Quattro app interne'],['PLANNER, iMAPS, ORBIT and STATUS.','PLANNER, iMAPS, ORBIT e STATUS.']],
  [['2026','2026'],['Automation without a PC','Automazione senza PC'],['ORBIT runs weekly on GitHub Actions; the second brain starts in Obsidian.','ORBIT gira ogni settimana su GitHub Actions; nasce il second brain in Obsidian.']],
  [['2026','2026'],['One sign-in, one knowledge base','Un accesso, una base di conoscenza'],['One Microsoft sign-in for all four apps; the second brain rebuilt weekly for Claude and Grok.','Un unico accesso Microsoft per le quattro app; il second brain ricostruito ogni settimana per Claude e Grok.']]
 ];
-const drawTl=()=>{$('#tl').innerHTML=tl.map(t=>`<div><b>${L(...t[0])}</b><span><h3>${esc(L(...t[1]))}</h3><p>${esc(L(...t[2]))}</p></span></div>`).join('')};
+const drawTl=()=>{$('#tl').innerHTML=tl.map((t,i)=>`<div>${i&&L(...t[0])===L(...tl[i-1][0])?'':`<b>${L(...t[0])}</b>`}<span><h3>${esc(L(...t[1]))}</h3><p>${esc(L(...t[2]))}</p></span></div>`).join('')};
 
 
 
@@ -627,11 +632,11 @@ const incs=[
  {t:['Wrong patient on images','Paziente errato sulle immagini'],ko:0,v:['Demographics changed in RIS after the order was sent: update message not forwarded. Owner: Vendor A.','Anagrafica modificata nel RIS dopo l’invio della richiesta: aggiornamento non inoltrato. Responsabile: Vendor A.']}
 ];
 let ic=0;
-const drawTr=()=>{const I=incs[ic];
+const drawTr=()=>{if(!$('#trace'))return;const I=incs[ic];
  $('#trace').innerHTML=`<p class="label" style="margin:0 0 8px">${L('Incident tracer · simulated','Traccia incidente · simulazione')}</p><div class="inc">${incs.map((x,k)=>`<button data-i="${k}" aria-pressed="${k===ic}">${esc(L(...x.t))}</button>`).join('')}</div><div class="chain">${hops.map((h,k)=>{
   const st=k<I.ko?'ok':k===I.ko?'ko':'';
   return `<div class="hop"><span class="dot" style="background:${k<=I.ko?'#2b9e6b':'var(--line)'}"></span><span><b>${h[0]}</b> <small>${esc(L(...h[1]))}</small></span><small>${h[2]}</small></div>`+(k<hops.length-1?`<div class="link l${st}"><i></i><span>${msgs[k]} ${st==='ok'?'✓':st==='ko'?L('✗ stops here','✗ si ferma qui'):''}</span></div>`:'');}).join('')}</div><div class="verdict2"><b>${L('Root cause','Causa')}:</b> ${esc(L(...I.v))}</div>`;};
-$('#trace').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ic=+b.dataset.i;drawTr()}});
+$('#trace')&&$('#trace').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ic=+b.dataset.i;drawTr()}});
 
 const setLang=l=>{
  lang=l==='it'?'it':'en';
