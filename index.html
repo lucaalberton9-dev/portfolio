@@ -20,6 +20,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Luca Alberton | Portfolio">
 <meta name="twitter:image" content="https://lucaalberton9-dev.github.io/portfolio/og-image.jpg">
+<link rel="canonical" href="https://lucaalberton9-dev.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2326292e'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='700' fill='%23fff'%3ELA%3C/text%3E%3Crect x='7' y='25' width='18' height='3' fill='%23b3122e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Michroma&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -303,6 +305,24 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 .verdict2{margin-top:12px;background:var(--card);border-radius:12px;padding:10px 12px;font-size:14px;border:1px solid var(--line)}
 .verdict2 b{color:var(--coral)}
 .pcard .sub{text-transform:uppercase;letter-spacing:.14em;font-size:13px;font-weight:600}.pcard.alt .plist{margin-top:14px}.pcard.alt .plist li{color:var(--ink);border-color:var(--line);font-size:20px;padding:10px 0}.pcard.alt .plist li:last-child{border-bottom:1px solid var(--line)}
+.story{display:grid;gap:10px;margin:14px 0 6px}
+.story div{border-top:1px solid var(--line);padding-top:8px}
+.story b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--coral)}
+.story span{font-size:15px;color:var(--soft)}
+.stack{font-size:13px;color:var(--soft);margin:10px 0 0}
+.lang button{min-height:40px;min-width:44px}
+@media(max-width:640px){
+ nav .scroll{display:flex;order:3;width:100%;overflow-x:auto;gap:6px;scrollbar-width:none;border-top:1px solid #ffffff1f}
+ nav .scroll::-webkit-scrollbar{display:none}
+ nav .scroll a{display:inline-flex;align-items:center;flex:1 0 auto;justify-content:center;min-height:42px;padding:0 2px;font-size:12px}
+ 
+ nav .wrap{flex-wrap:wrap;column-gap:12px;row-gap:4px;padding-top:6px}
+ html{scroll-padding-top:104px}
+ .poster{display:block;position:relative;aspect-ratio:390/560;overflow:hidden}
+ .poster iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
+ .poster span{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap;background:var(--coral);color:#fff;font-weight:600;border-radius:999px;padding:12px 22px;box-shadow:0 8px 24px #0008}
+ .app .full{display:none}
+}
 </style>
 </head>
 <body>
@@ -396,7 +416,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 
 <section class="band" id="apps"><div class="wrap">
  <h2 data-i18n="apps_h">Four web apps, live company data in one place</h2>
- <p class="lead" data-i18n="apps_lead">One Microsoft sign-in, data read straight from SharePoint, no copies. Below, the real apps running on invented data: try them.</p>
+ <p class="lead" data-i18n="apps_lead">One Microsoft sign-in and live company data; the satellite one recalculates itself every week. Below, the real apps running on invented data: try them.</p>
  <div class="tabs" role="tablist" id="tabs"></div>
  <div id="appview"></div>
  <p class="note" data-i18n="apps_note">Demos on fictional data. The real apps sit behind the company sign-in.</p>
@@ -482,7 +502,7 @@ const IT={
  filt_all:'Project management office · 18',
  filt_ut:'Ufficio tecnico · 7',
  apps_h:'Quattro app web, i dati aziendali live in un solo posto',
- apps_lead:'Un accesso Microsoft, dati letti direttamente da SharePoint, nessuna copia. Qui sotto le app vere, con dati inventati: provale.',
+ apps_lead:'Un solo accesso Microsoft e dati aziendali aggiornati; quella satellitare si ricalcola da sola ogni settimana. Qui sotto le app vere, con dati inventati: provale.',
  apps_note:'Demo su dati fittizi. Le app reali sono dietro l’accesso aziendale.',
  br_h:'Un second brain che ogni AI può leggere',
  br_lead:'Un vault Obsidian aggiornato man mano che l’azienda procede, da un agente programmato. Le AI lo leggono soltanto e lasciano le note nuove in ingresso: così resta coerente.',
@@ -534,7 +554,7 @@ const L=(en,it)=>lang==='it'?it:en;
 const nodes=[
  {id:'pm',x:280,y:220,r:58,t:['PM office','Ufficio PM'],c:'#26292e',h:['The PM office','L’ufficio PM'],d:['Four PMs running a multi-site solar and wind O&M portfolio. Everything started here.','Quattro PM su un portafoglio O&M fotovoltaico ed eolico multi-sito. Tutto è nato qui.']},
  {id:'sk',x:110,y:95,r:44,t:['18 skills','18 skill'],c:'#4a5058',h:['Company AI skills','Skill di AI aziendali'],d:['Procedures for mail, tickets, quotes, orders, reports, calibrations and archive, shared with every PM.','Procedure per mail, ticket, preventivi, ordini, report, tarature e archivio, condivise con ogni PM.']},
- {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal ad hoc apps','App interne su misura'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, data read live from SharePoint.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati letti live da SharePoint.']},
+ {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal ad hoc apps','App interne su misura'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, live company data.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati aziendali aggiornati.']},
  {id:'br',x:455,y:350,r:44,t:['2nd brain','2nd brain'],c:'#2b9e6b',h:['Second brain','Second brain'],d:['An Obsidian wiki rebuilt every Friday by a scheduled agent, read by Claude and Grok.','Una wiki Obsidian ricostruita ogni venerdì da un agente programmato, letta da Claude e Grok.']},
  {id:'ut',x:110,y:350,r:44,t:['Tech office','Uff. tecnico'],c:'#6c737c',h:['Technical office','Ufficio tecnico'],d:['Second office on board: seven shared skills, training by me, a mail skill on the way.','Secondo ufficio coinvolto: sette skill condivise, formazione tenuta da me, una skill mail in arrivo.']},
  {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#9aa1a9',h:['Company systems','Sistemi aziendali'],d:['SharePoint, Outlook, Teams, ticketing and ERP. Agents read; writing needs human approval.','SharePoint, Outlook, Teams, ticketing ed ERP. Gli agenti leggono; per scrivere serve l’approvazione umana.']}
@@ -542,8 +562,9 @@ const nodes=[
 let ecoSel=null;
 const drawEco=()=>{
  const eco=$('#eco');
+ eco.setAttribute('viewBox','0 -12 560 460');
  eco.innerHTML=nodes.slice(1).map(n=>`<line x1="280" y1="220" x2="${n.x}" y2="${n.y}" stroke="var(--line)" stroke-width="3"/>`).join('')+
-  nodes.map(n=>`<g class="n${n.id===ecoSel?' on':''}" tabindex="0" data-id="${n.id}" role="button" aria-label="${esc(L(...n.h))}"><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${n.c}"/><text x="${n.x}" y="${n.y+5}" text-anchor="middle" fill="#fff" font-size="${n.r>50?17:14}" font-weight="600" font-family="Inter,sans-serif">${esc(L(...n.t))}</text></g>`).join('');
+  nodes.map(o=>{const n=matchMedia('(max-width:640px)').matches?{...o,r:o.r*1.2,f:o.r>50?23:19}:o;return `<g class="n${n.id===ecoSel?' on':''}" tabindex="0" data-id="${n.id}" role="button" aria-label="${esc(L(...n.h))}"><circle cx="${n.x}" cy="${n.y}" r="${n.r}" fill="${n.c}"/><text x="${n.x}" y="${n.y+5}" text-anchor="middle" fill="#fff" font-size="${n.f||(n.r>50?17:14)}" font-weight="600" font-family="Inter,sans-serif">${esc(L(...n.t))}</text></g>`}).join('');
  const n=nodes.find(x=>x.id===ecoSel);
  $('#ecoinfo').innerHTML=n?`<h3>${esc(L(...n.h))}</h3><p>${esc(L(...n.d))}</p>`:`<h3>${L('Tap a node','Tocca un nodo')}</h3><p>${L('Each part of the ecosystem, what it does and how it connects to the rest.','Ogni parte dell’ecosistema: cosa fa e come si collega al resto.')}</p>`;
 };
@@ -591,13 +612,17 @@ const apps={
  orbit:{n:'ORBIT',h:['Grass growth from orbit','La crescita dell’erba vista dal satellite'],d:['Satellite vegetation monitoring for ground-mounted plants. Runs by itself every Monday and flags where mowing is due.','Monitoraggio satellitare della vegetazione negli impianti a terra. Gira da solo ogni lunedì e segnala dove serve lo sfalcio.'],b:[['A traffic light per plant: mow, plan, all good','Un semaforo per impianto: tagliare, programmare, in ordine'],['Open a plant: regrowth and 18-month trend','Apri un impianto: ricrescita e andamento di 18 mesi'],['Runs unattended every week','Gira da solo ogni settimana']]},
  status:{n:'STATUS',h:['Every maintenance at a glance','Tutte le manutenzioni a colpo d’occhio'],d:['Live O&M status of the whole portfolio, read from the master register at every opening.','Stato O&M live di tutto il portafoglio, letto dal registro master a ogni apertura.'],b:[['Press Enter, then explore map and services','Premi Entra, poi esplora mappa e servizi'],['Visits done and due, service by service','Uscite fatte e da fare, servizio per servizio'],['Read-only, always current','Sola lettura, sempre aggiornata']]}
 };
+const CS={"planner": [["Weekly planning lived in spreadsheets, hard to read and to share.", "La pianificazione settimanale viveva in fogli di calcolo, difficili da leggere e condividere."], ["HTML and JavaScript · Microsoft sign-in · Microsoft Graph · SharePoint", "HTML e JavaScript · accesso Microsoft · Microsoft Graph · SharePoint"]], "imaps": [["Finding one faulty or replaced module among thousands, on paper drawings.", "Trovare un modulo guasto o sostituito tra migliaia, su disegni di carta."], ["HTML and JavaScript · Python for plant geometry · Microsoft Graph · SharePoint", "HTML e JavaScript · Python per la geometria degli impianti · Microsoft Graph · SharePoint"]], "orbit": [["Knowing where grass needs mowing without going on site to look.", "Sapere dove serve lo sfalcio senza andare sul posto a guardare."], ["Python · Copernicus Sentinel-2 · GitHub Actions · encrypted results", "Python · Copernicus Sentinel-2 · GitHub Actions · risultati cifrati"]], "status": [["A status page that had to be regenerated to stay current.", "Una pagina di stato da rigenerare ogni volta per restare aggiornata."], ["HTML and JavaScript · reads the Excel register in the browser · read-only", "HTML e JavaScript · legge il registro Excel nel browser · sola lettura"]]};
 const SRC={planner:'demo/planner.html',imaps:'demo/imaps.html#demo-field',orbit:'demo/orbit.html#impianti',status:'demo/status.html'};
 let cur='planner';
 const drawApp=()=>{
  const a=apps[cur];
  $('#tabs').innerHTML=Object.entries(apps).map(([k,x])=>`<button role="tab" data-k="${k}" aria-selected="${k===cur}">${x.n}</button>`).join('');
- $('#appview').innerHTML=`<div class="app"><div class="desc"><h3>${esc(L(...a.h))}</h3><p>${esc(L(...a.d))}</p><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul><a class="full" href="${SRC[cur]}" target="_blank" rel="noopener">${L('Open full screen ↗','Apri a tutto schermo ↗')}</a></div><div class="dev"><div class="bar"><i></i><i></i><i></i><b>${a.n}</b><small>${L('real app · fictional data','app vera · dati fittizi')}</small></div><iframe class="appframe" src="${SRC[cur]}" title="${a.n} demo" loading="lazy"></iframe></div></div>`;
+ $('#appview').innerHTML=`<div class="app"><div class="desc"><h3>${esc(L(...a.h))}</h3><div class="story"><div><b>${L('Problem','Problema')}</b><span>${esc(L(...CS[cur][0]))}</span></div><div><b>${L('What I built','Cosa ho costruito')}</b><span>${esc(L(...a.d))}</span></div></div><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul><p class="stack">${esc(L(...CS[cur][1]))}</p>${lang==='en'?'<p class="stack">The app interface is in Italian, as used by the team.</p>':''}<a class="full" href="${SRC[cur]}" target="_blank" rel="noopener">${L('Open full screen ↗','Apri a tutto schermo ↗')}</a></div><div class="dev"><div class="bar"><i></i><i></i><i></i><b>${a.n}</b><small>${L('real app · fictional data','app vera · dati fittizi')}</small></div>${PH.matches?`<a class="poster" href="${SRC[cur]}" target="_blank" rel="noopener" aria-label="${a.n} demo"><iframe src="${SRC[cur]}" tabindex="-1" aria-hidden="true" scrolling="no" loading="lazy"></iframe><span>${L('Try the demo ↗','Prova la demo ↗')}</span></a>`:`<iframe class="appframe" src="${SRC[cur]}" title="${a.n} demo" loading="lazy"></iframe>`}</div></div>`;
 };
+const PH=matchMedia('(max-width:640px)');PH.addEventListener('change',drawApp);
+// phone preview of STATUS: skip its welcome screen
+$('#appview').addEventListener('load',e=>{const f=e.target;if(cur!=='status'||!f.closest('.poster'))return;let n=0;const t=setInterval(()=>{try{const b=[...f.contentDocument.querySelectorAll('button')].find(x=>x.textContent.trim()==='Entra'&&x.offsetParent);if(b){b.click();clearInterval(t)}}catch(x){}if(++n>20)clearInterval(t)},500)},true);
 $('#tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.k!==cur){cur=b.dataset.k;drawApp()}});
 
 const drawNet=()=>{
