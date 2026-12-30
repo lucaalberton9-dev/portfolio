@@ -1,0 +1,2 @@
+/* la schermata iniziale (#gate) compare subito, prima dell'app, a ogni apertura; dopo "Aggiorna" il segnale planner_refresh cambia solo il testo. Rete di sicurezza di 60 s. */
+try{document.documentElement.classList.add("gating");setTimeout(function(){document.documentElement.classList.remove("gating")},60000);}catch(e){}
