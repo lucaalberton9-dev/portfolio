@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Portfolio Luca Alberton</title>
-<meta name="claude:search" content="Personal portfolio of a project manager working on agentic AI workflows. Graphite and red poster-style hero with an illustrated project plan wired to AI agents and a human sign-off, a projects section and a first case study with interactive app demos on fictional data. Also known as resume site, case study page.">
-<meta name="description" content="Portfolio of Luca Alberton, Project Manager: project management and agentic AI workflows. First case study: the AI transition of a solar and wind O&M project office, with interactive demos on fictional data.">
+<meta name="claude:search" content="Personal portfolio of a project manager working on agentic AI workflows. Graphite and red poster-style hero with an illustrated project plan wired to AI agents and a human sign-off, a projects section, a case study with app demos on fictional data, and a scroll-driven sunrise that opens OVERSUN, a solar maintenance product, with a mark-and-snap toy and a live demo. Also known as resume site, case study page.">
+<meta name="description" content="Portfolio of Luca Alberton, Project Manager: project management and agentic AI workflows. OVERSUN, a solar O&M product in free beta, and the AI transition of a solar and wind O&M project office, with interactive demos on fictional data.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Luca Alberton">
 <meta property="og:title" content="Luca Alberton | Portfolio">
-<meta property="og:description" content="Project Management | Agentic AI Workflows. Projects and a first case study: the AI transition of an O&amp;M project office.">
+<meta property="og:description" content="Project Management | Agentic AI Workflows. OVERSUN, a solar O&amp;M product, and the AI transition of an O&amp;M project office.">
 <meta property="og:url" content="https://lucaalberton9-dev.github.io/portfolio/">
 <meta property="og:image" content="https://lucaalberton9-dev.github.io/portfolio/og-image.jpg">
 <meta property="og:image:secure_url" content="https://lucaalberton9-dev.github.io/portfolio/og-image.jpg">
@@ -23,7 +23,7 @@
 <link rel="canonical" href="https://lucaalberton9-dev.github.io/portfolio/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2326292e'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='15' font-weight='700' fill='%23fff'%3ELA%3C/text%3E%3Crect x='7' y='25' width='18' height='3' fill='%23b3122e'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Michroma&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Michroma&family=Syncopate&family=Jost:wght@300&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--g:#26292e;--g2:#33373d;--lime:#eceef0;--coral:#b3122e;--bg:light-dark(#ffffff,#141619);--ink:light-dark(#16181b,#eceef0);--soft:light-dark(#555b63,#a7adb5);--tint:light-dark(#f1f2f4,#1d2024);--card:light-dark(#ffffff,#22252a);--line:light-dark(#dfe2e6,#34383e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -323,11 +323,99 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  .poster span{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);white-space:nowrap;background:var(--coral);color:#fff;font-weight:600;border-radius:999px;padding:12px 22px;box-shadow:0 8px 24px #0008}
  .app .full{display:none}
 }
+/* ---------- OVERSUN ---------- */
+.ovs{--night:#100428;--cy:#17b3e8;--ovt:#cfcbe6;color:#fff;background:var(--night)}
+.ovw{font-family:Syncopate,Michroma,sans-serif;font-weight:400;letter-spacing:.14em;text-transform:uppercase}
+.ovw i{font-style:normal;color:#17b3e8}
+.im{white-space:nowrap}.im i{font:300 1.3em/0 Jost,Inter,sans-serif;color:#17b3e8;letter-spacing:.06em}
+.pcard.ov{grid-column:1/-1;min-height:clamp(300px,30vw,400px);background:linear-gradient(#100428,#1b0b52 62%,#0d0a34);color:#fff;display:flex;flex-direction:column;justify-content:flex-start;isolation:isolate}
+.pcard.ov .sc{position:absolute;inset:0;z-index:-1;--h:30%}
+.pcard.ov .sun{left:72%;width:min(860px,150%);transform:translate(-50%,62%);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.pcard.ov:is(:hover,:focus-visible,.up) .sun{transform:translate(-50%,46%)}
+.pcard.ov::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#100428e8 8%,#10042899 42%,transparent 70%)}
+.pcard.ov .meta{color:#8fdcf7}
+.pcard.ov h3{font-family:Syncopate,Michroma,sans-serif;font-size:clamp(26px,4.6vw,60px);letter-spacing:.12em;margin:14px 0 14px;line-height:1}
+.pcard.ov p{font-size:18px;max-width:42ch;color:#ddd7f2}
+.pcard.ov .go{align-self:flex-start;margin-top:auto;background:#fff;color:#18063c}
+.sc{--h:32%;pointer-events:none}
+.sun{position:absolute;left:50%;bottom:var(--h);aspect-ratio:1;transform:translate(-50%,50%)}
+.sun svg,.field svg{width:100%;height:100%;display:block}
+.rays{transform-origin:400px 400px;animation:spin 240s linear infinite}
+.field{position:absolute;inset:auto 0 0;height:var(--h);background:linear-gradient(#1a2f86,#0d0a34 80%);border-top:1px solid #8fdcf7bf}
+.field::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,#100428)}
+
+.dawn{--t:1;--n:1;--s:1;--f:1;--e:1;--q:0;height:260vh;position:relative;background:#100428}
+.dawn .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#26292e;isolation:isolate}
+.dawn .night{position:absolute;inset:0;z-index:-3;opacity:var(--n);background:linear-gradient(#100428,#1b0b52 60%,#0d0a34)}
+.dawn .sc{position:absolute;inset:0;z-index:-2;--h:clamp(170px,31vh,330px)}
+.dawn .sun{width:clamp(620px,96vw,1700px);max-width:190vh;opacity:var(--s);transform:translate(-50%,calc(50% + (1 - var(--s))*46%));will-change:transform}
+.dawn .field{opacity:calc(.12 + var(--f)*.88)}
+.dawn .field::before{content:"";position:absolute;inset:0;background:#26292e;opacity:calc((1 - var(--f))*.7)}
+.dawn .txt{position:absolute;inset:0 0 30%;display:grid;place-items:center;text-align:center;padding:60px 20px 0}
+.dawn .txt>*{grid-area:1/1}
+.dawn .pre{opacity:var(--q);transform:translateY(calc((1 - var(--q))*-26px));font:400 clamp(34px,5.4vw,76px)/1.08 "Instrument Serif",Georgia,serif;max-width:15ch;margin:0;color:#fff;text-wrap:balance}
+.dawn .who2{opacity:var(--e);transform:translateY(calc((1 - var(--e))*22px));display:grid;justify-items:center;gap:20px;margin-top:min(24vw,210px)}
+.dawn h2{margin:0;font-size:clamp(34px,9.2vw,142px);line-height:1;letter-spacing:.12em;margin-right:-.12em;white-space:nowrap}
+.dawn h2 span{opacity:calc(.07 + .93*var(--l,1));text-shadow:0 0 calc(var(--l,1)*40px) #17b3e866}
+.dawn h2 .su{color:#17b3e8}
+.dawn .pay{margin:0;font:400 clamp(10px,1.1vw,14px)/1.6 Syncopate,Michroma,sans-serif;letter-spacing:.2em;color:#ddd7f2;text-wrap:balance}
+.ovb{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;background:#fff;color:#18063c;border:0}
+.ovb.g{background:#100428b3;color:#fff;border:1px solid #ffffff66}.ovb:hover{background:#17b3e8;color:#071527;border-color:#17b3e8}
+.ovs a:focus-visible,.ovs button:focus-visible,.ovs .mk:focus-visible,.pcard.ov:focus-visible{outline-color:#17b3e8}
+.rowb{display:flex;gap:10px;flex-wrap:wrap}.dawn .rowb{justify-content:center}
+
+.ovs h2,.ovs h3{color:#fff}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.tri b{display:block;color:#8fdcf7;font-size:15px;margin-bottom:12px}
+.tri p{margin:0;font:400 clamp(23px,2.1vw,31px)/1.22 "Instrument Serif",Georgia,serif;color:#fff}
+@media(max-width:860px){.tri{grid-template-columns:minmax(0,1fr);gap:28px}}
+
+.snap{background:#1a0745}.snap .lead,.ovd .lead{color:#cfcbe6}
+.sn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);margin-top:34px;align-items:start}
+.desk{position:relative;border-radius:22px;background:#0c0220;display:flex;flex-direction:column;justify-content:center;padding:clamp(18px,3vw,38px);overflow:hidden;min-height:440px}
+.paper{position:relative;background:#fbfaf5;color:#1b1830;border-radius:3px;padding:clamp(12px,1.8vw,22px);box-shadow:0 24px 50px #0009;transform:rotate(-2.2deg);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.desk.shot .paper{transform:rotate(0)}
+.paper .hd{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:600;margin-bottom:10px}.paper .hd span{font-weight:400;color:#5b5870}
+.paper svg{display:block;width:100%;height:auto;touch-action:manipulation}
+.mk{cursor:pointer}.mk:hover rect{fill:#dfeefb}.mk:focus{outline:none}.mk:focus-visible rect{stroke:#0b7ea3;stroke-width:3}
+.mk path{fill:none;stroke:#d3122e;stroke-width:3.4;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60;transition:stroke-dashoffset .22s}
+.mk[aria-pressed=true] path{stroke-dashoffset:0}.mk[aria-pressed=true] path+path{transition-delay:.16s}
+.cam{position:absolute;inset:14px;pointer-events:none;opacity:0;transform:scale(1.05);transition:.35s}
+.desk.aim .cam{opacity:1;transform:none}
+.cam i{position:absolute;width:34px;height:34px;border:3px solid #fff}
+.cam i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}.cam i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}.cam i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}.cam i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.fl{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}.desk.flash .fl{animation:fl .5s ease-out}@keyframes fl{0%{opacity:0}12%{opacity:.95}100%{opacity:0}}
+.sbar{display:flex;align-items:center;gap:12px;margin-top:26px;flex-wrap:wrap}.sbar p{margin:0;flex:1 1 150px;font-size:14px;color:#cfcbe6}
+.shut{display:inline-flex;align-items:center;gap:12px;min-height:56px;border-radius:999px;border:0;background:#fff;color:#18063c;font-weight:600;padding:0 24px 0 8px}
+.shut::before{content:"";width:40px;height:40px;border-radius:50%;border:3px solid #18063c;background:#d3122e;box-shadow:inset 0 0 0 3px #fff}
+.shut.re{padding:0 24px}.shut.re::before{display:none}.shut:disabled{opacity:.45;cursor:default}
+.app2{border-radius:22px;overflow:hidden;background:#fbfbfe;color:#16122b;display:flex;flex-direction:column;min-height:440px}
+.app2 .top{background:#100428;color:#fff;display:flex;align-items:center;gap:14px;padding:12px 18px;border-bottom:1px solid #ffffff1f;font-size:14px}
+.app2 .top .ovw{font-size:14px;letter-spacing:.08em}.app2 .top strong{margin-inline-start:auto;font-size:22px;color:#ff5c98}.app2 .top small{font-size:13px;color:#cfcbe6}
+.app2 .mp{padding:16px 18px 4px}.app2 svg{display:block;width:100%;height:auto}
+.app2 .hit{opacity:0;transform-box:fill-box;transform-origin:center;animation:hit .45s cubic-bezier(.3,1.8,.5,1) forwards}@keyframes hit{from{opacity:0;transform:scale(2.4)}to{opacity:1;transform:none}}
+.app2 table{font-size:14px}.app2 th,.app2 td{border-color:#e4e2ee;padding:8px 6px}.app2 th{color:#5b5870}
+.app2 td:nth-child(2){font-variant-numeric:tabular-nums}
+.app2 tbody tr{animation:rowin .35s both}@keyframes rowin{from{opacity:0;transform:translateY(8px)}}
+.app2 .tb{padding:6px 18px 0;flex:1}.app2 .empty{color:#5b5870;font-size:15px;margin:18px 0}
+.app2 .ft{padding:12px 18px 18px}.app2 .ft button{background:#18063c;color:#fff;border:0;border-radius:999px;font-weight:600;padding:0 20px;min-height:46px}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 4px;font-size:13px;color:#5b5870;animation:rowin .4s both}
+.wk .jb{grid-column:3/5;margin-top:6px;background:#fff0e4;border:1px solid #f8d2b4;border-left:5px solid #f07c2a;color:#8a3a06;border-radius:8px;padding:8px 10px;font-weight:600;animation:slide .6s .25s cubic-bezier(.2,.7,.2,1) both}.wk .jb small{display:block;font-weight:400;font-size:13px}
+@keyframes slide{from{opacity:0;transform:translateX(-60px)}}
+@media(max-width:860px){.sn{grid-template-columns:minmax(0,1fr)}.desk,.app2{min-height:0}.app2.off .mp{display:none}}
+
+.ovd .dev{border-color:#ffffff26;background:#0c1424;margin-top:28px;box-shadow:0 30px 80px -20px #17b3e84d}
+.ovd .bar{background:#0c1424;border-bottom:1px solid #ffffff1a}.ovd .bar i:first-child{background:#17b3e8}.ovd .bar small{color:#cfcbe6}
+.ovd .poster span{background:#fff;color:#18063c}
+.ovd .rowb{margin-top:26px}.ovd .note{color:#cfcbe6;margin-top:14px}
+.badge{display:inline-block;font-size:13px;font-weight:600;border-radius:99px;padding:4px 12px;margin:0 0 14px;background:#2b9e6b;color:#fff}.badge.wip{background:var(--tint);color:var(--ink)}
+@media(max-width:600px){.pcard.ov{min-height:380px}.pcard.ov p{font-size:16px}.pcard.ov::before{background:linear-gradient(#100428cc 40%,transparent 80%)}.pcard.ov .sun{width:180%}.dawn{height:230vh}.dawn .txt{padding-top:100px}.dawn .sun{width:900px;max-width:none}.pcard.ov .sun{left:50%}.dawn .pay{letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.dawn{height:auto}.dawn .stage{position:relative}.app2 .hit{opacity:1}}
 </style>
 </head>
 <body>
 
-<nav><div class="wrap"><b>Luca Alberton</b><div class="scroll"><a href="#about" data-i18n="nav_about">About</a><a href="#projects" data-i18n="nav_projects">Projects</a><a href="#ai-transition" data-i18n="nav_ai">AI transition</a><a href="#apps" data-i18n="nav_apps">App demos</a><a href="#contact" data-i18n="nav_contact">Contact</a></div>
+<nav><div class="wrap"><b>Luca Alberton</b><div class="scroll"><a href="#about" data-i18n="nav_about">About</a><a href="#projects" data-i18n="nav_projects">Projects</a><a href="#ai-transition" data-i18n="nav_ai">AI transition</a><a href="#oversun">OVERSUN</a><a href="#contact" data-i18n="nav_contact">Contact</a></div>
 <div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">EN</button><button data-lang="it" aria-pressed="false">IT</button></div></div></nav>
 
 <header class="band intro green" id="about"><div class="wrap">
@@ -335,7 +423,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
   <h1 aria-label="Luca Alberton portfolio">Portfolio</h1>
   <p class="role" data-i18n="intro_role">Project Manager · Agentic AI workflows</p>
   <p class="lead" data-i18n="intro_lead">Running projects, understanding workflows and building agentic infrastructures that turn daily procedures into repeatable, verified work.</p>
-  <div class="cta"><a class="pri" href="#ai-transition" data-i18n="cta1">See the AI transition</a><a class="sec" href="https://www.linkedin.com/in/albertonluca99">LinkedIn</a></div>
+  <div class="cta"><a class="pri" href="#ai-transition" data-i18n="cta1">See the AI transition</a><a class="sec" href="#oversun" data-i18n="cta2">Discover OVERSUN</a><a class="sec" href="https://www.linkedin.com/in/albertonluca99">LinkedIn</a></div>
   <div class="focus">
    <div><b data-i18n="f1_t">Project management</b><span data-i18n="f1_d">Projects led end to end: planning, people, suppliers and delivery.</span></div>
    <div><b data-i18n="f2_t">Agentic AI workflows</b><span data-i18n="f2_d">AI skills, web apps and knowledge bases I build and run.</span></div>
@@ -354,14 +442,20 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 <section class="band" id="projects"><div class="wrap">
  <h2 data-i18n="proj_h">Projects</h2>
  <div class="pcards">
+  <a class="pcard ov" href="#oversun"><div class="sc" data-scene aria-hidden="true"></div>
+   <span class="meta" data-i18n="po_meta">Product · free beta · 2026</span>
+   <h3 aria-label="OVERSUN">OVER<span style="color:#17b3e8">SUN</span></h3>
+   <p data-i18n="po_d">Software for the teams that keep solar plants running. Conceived, designed and brought online by me, with AI agents writing the code.</p>
+   <span class="go" data-i18n="po_go">Watch it rise ↓</span>
+  </a>
   <a class="pcard main" href="#ai-transition">
    <span class="meta" data-i18n="p1_meta">Reflow S.r.l. · 2026</span>
    <h3 data-i18n="p1_t">AI transition of an O&amp;M project office</h3>
    <p data-i18n="p1_d">AI skills, web apps and a shared knowledge base: born in the PM office, now used company-wide.</p>
-   <ul class="plist"><li data-i18n="pl1">Skills shared with the staff, centralized updates</li><li data-i18n="pl2">Four internal web apps, solving problems, smoothing processes</li><li data-i18n="pl3">A second brain automatically updated as the company grows</li><li data-i18n="pl4">A new work culture</li></ul>
+   <ul class="plist"><li data-i18n="pl1">Skills shared with the staff, centralized updates</li><li data-i18n="pl2">Two internal web apps, solving problems, smoothing processes</li><li data-i18n="pl3">A second brain automatically updated as the company grows</li><li data-i18n="pl4">A new work culture</li></ul>
    <div class="pnums">
     <div><strong>18</strong><span data-i18n="fig1">company AI skills</span></div>
-    <div><strong>4</strong><span data-i18n="fig2">internal web apps</span></div>
+    <div><strong>2</strong><span data-i18n="fig2">internal web apps</span></div>
     <div><strong>2</strong><span data-i18n="fig3">offices onboarded, and counting</span></div>
     <div><strong>1</strong><span data-i18n="fig4">knowledge base, constantly updated</span></div>
    </div>
@@ -398,7 +492,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  <div>
   <p class="who" data-i18n="hero_who">Project Manager · Renewable energy · solar &amp; wind O&amp;M</p>
   <h2 data-i18n="hero_h">An O&amp;M project office rebuilt around AI agents</h2>
-  <p class="lead" data-i18n="hero_lead">Leading the AI transition of a solar and wind O&amp;M office: 18 AI skills, four web apps on live data and a knowledge base shared by several AIs. Built and run by yours truly, now used company-wide.</p>
+  <p class="lead" data-i18n="hero_lead">Leading the AI transition of a solar and wind O&amp;M office: 18 AI skills, two web apps on live data and a knowledge base shared by several AIs. Built and run by yours truly, now used company-wide.</p>
  </div>
  <div>
   <svg id="eco" viewBox="0 0 560 440" role="img" aria-label="AI ecosystem diagram"></svg>
@@ -415,7 +509,7 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
 </div></section>
 
 <section class="band" id="apps"><div class="wrap">
- <h2 data-i18n="apps_h">Four web apps, live company data in one place</h2>
+ <h2 data-i18n="apps_h">Two web apps, live company data in one place</h2>
  <p class="lead" data-i18n="apps_lead">One Microsoft sign-in and live company data; the satellite one recalculates itself every week. Below, the real apps running on invented data: try them.</p>
  <div class="tabs" role="tablist" id="tabs"></div>
  <div id="appview"></div>
@@ -451,6 +545,41 @@ footer h2{font-size:clamp(20px,2.6vw,30px)}
  </div>
 </div></section>
 
+<section class="dawn ovs" id="oversun" aria-label="OVERSUN"><div class="stage">
+ <div class="night"></div><div class="sc" data-scene aria-hidden="true"></div>
+ <div class="txt">
+  <p class="pre" data-i18n="ov_pre">Then, a product of its own.</p>
+  <div class="who2"><h2 class="ovw" aria-label="OVERSUN"><span>O</span><span>V</span><span>E</span><span>R</span><span class="su">S</span><span class="su">U</span><span class="su">N</span></h2>
+   <p class="pay" data-i18n="ov_pay">PV O&amp;M software · free beta online</p>
+   <div class="rowb"><a class="ovb" href="#mark-snap" data-i18n="ov_c1">See it work</a><a class="ovb g" href="https://oversunsoftware.com/en/" data-ovl target="_blank" rel="noopener">oversunsoftware.com ↗</a></div></div>
+ </div>
+</div></section>
+
+<section class="band ovs" id="oversun-story"><div class="wrap tri">
+ <div><b data-i18n="ov_1t">The problem</b><p data-i18n="ov_1d">In solar maintenance the week lives in a spreadsheet, and the broken module on a paper drawing.</p></div>
+ <div><b data-i18n="ov_2t">The product</b><p data-i18n="ov_2d">PLANNER says who goes where. iMAPS says which module to replace. OVERSUN makes them one.</p></div>
+ <div><b data-i18n="ov_3t">My role</b><p data-i18n="ov_3d">Field knowledge, product decisions, testing. I directed the AI agents that wrote the code, from first prototype to live beta.</p></div>
+</div></section>
+
+<section class="band ovs snap" id="mark-snap"><div class="wrap">
+ <h2 data-i18n="sn_h">Mark it by pen. Snap it. Done.</h2>
+ <p class="lead" data-i18n="sn_l">On site, paper still wins. So iMAPS reads it: cross out the broken modules, take a photo and the list writes itself. Try it.</p>
+ <div class="sn">
+  <div><div class="desk" id="desk"><div class="paper"><div class="hd"><b data-i18n="sn_p">Solar Hill · site sheet</b><span data-i18n="sn_s">tables 1–3</span></div><svg id="sheet" viewBox="0 0 520 330" role="group" aria-label="Module map"></svg></div><div class="cam"><i></i><i></i><i></i><i></i></div><div class="fl"></div></div>
+   <div class="sbar"><button class="shut" id="shut" type="button"></button><p id="snhint" aria-live="polite"></p></div></div>
+  <div class="app2 off" id="app2"></div>
+ </div>
+ <p class="note" style="color:#cfcbe6;margin-top:18px" data-i18n="sn_n">A simulation with invented serial numbers. In the real app the photo is read on your own device.</p>
+</div></section>
+
+<section class="band ovs ovd" id="oversun-demo"><div class="wrap">
+ <h2 data-i18n="od_h">Now the real thing</h2>
+ <p class="lead" data-i18n="od_l">PLANNER and iMAPS as they run in OVERSUN. Drag a job, open a map, tap a module, turn it into a job.</p>
+ <div id="ovdemo"></div>
+ <p class="note" data-i18n="od_n">Invented data. Whatever you change stays in this page and disappears when you reload.</p>
+ <div class="rowb"><a class="ovb" href="https://oversunsoftware.com/en/" data-ovl target="_blank" rel="noopener" data-i18n="od_c">Visit oversunsoftware.com ↗</a></div>
+</div></section>
+
 <footer class="band green" id="contact"><div class="wrap">
  <div><h2>Luca Alberton</h2><p data-i18n="ft_d">Project Management · Agentic AI Workflows · Treviso, Italy</p></div>
  <a class="btn" href="https://www.linkedin.com/in/albertonluca99" data-i18n="ft_btn">Connect on LinkedIn</a>
@@ -463,10 +592,31 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 
 
 const IT={
+ cta2:"Scopri OVERSUN",
+ po_meta:"Prodotto · beta gratuita · 2026",
+ po_d:"Il software per chi fa funzionare gli impianti fotovoltaici. Ideato, progettato e messo online da me, con agenti AI a scrivere il codice.",
+ po_go:"Guardalo sorgere ↓",
+ ov_pre:"Poi, un prodotto a sé.",
+ ov_pay:"PV O&amp;M software · beta gratuita online",
+ ov_c1:"Guardalo all’opera",
+ ov_1t:"Il problema",
+ ov_1d:"Nella manutenzione fotovoltaica la settimana vive in un foglio di calcolo e il modulo rotto su un disegno di carta.",
+ ov_2t:"Il prodotto",
+ ov_2d:"PLANNER dice chi va dove. iMAPS dice quale modulo sostituire. OVERSUN li unisce.",
+ ov_3t:"Il mio ruolo",
+ ov_3d:"Conoscenza del campo, scelte di prodotto, prove. Ho diretto gli agenti AI che hanno scritto il codice, dal primo prototipo alla beta online.",
+ sn_h:"Segna a penna. Scatta. Fatto.",
+ sn_l:"In campo la carta vince ancora. Allora iMAPS la legge: segni i moduli rotti, fai una foto e l’elenco si scrive da solo. Provalo.",
+ sn_p:"Collina Solare · foglio di campo",
+ sn_s:"tavoli 1–3",
+ sn_n:"Simulazione con seriali inventati. Nell’app vera la foto viene letta sul tuo dispositivo.",
+ od_h:"E adesso quello vero",
+ od_l:"PLANNER e iMAPS come girano in OVERSUN. Trascina un lavoro, apri una mappa, tocca un modulo, trasformalo in un lavoro.",
+ od_n:"Dati inventati. Quello che cambi resta in questa pagina e sparisce quando la ricarichi.",
+ od_c:"Visita oversunsoftware.com ↗",
  nav_about:'Chi sono',
  nav_projects:'Progetti',
  nav_ai:'Transizione AI',
- nav_apps:'Demo app',
  nav_contact:'Contatti',
  intro_role:'Project Manager · Workflow di AI agentica',
  cta1:'Scopri la transizione AI',
@@ -492,7 +642,7 @@ const IT={
  case_h:'Transizione AI di un ufficio progetti O&amp;M',
  hero_who:'Project Manager · Energie rinnovabili · O&amp;M fotovoltaico ed eolico',
  hero_h:'Un ufficio progetti O&amp;M ricostruito attorno agli agenti AI',
- hero_lead:'Alla guida della transizione AI di un ufficio O&amp;M fotovoltaico ed eolico: 18 skill di AI, quattro app web su dati live e una base di conoscenza condivisa da più AI. Costruito e gestito dal sottoscritto, oggi usato in tutta l’azienda.',
+ hero_lead:'Alla guida della transizione AI di un ufficio O&amp;M fotovoltaico ed eolico: 18 skill di AI, due app web su dati live e una base di conoscenza condivisa da più AI. Costruito e gestito dal sottoscritto, oggi usato in tutta l’azienda.',
  fig1:'skill di AI aziendali',
  fig2:'app web interne',
  fig3:'uffici coinvolti, e non finisce qui',
@@ -501,7 +651,7 @@ const IT={
  sk_lead:'Una skill è una procedura scritta che un agente AI segue passo per passo. Un aggiornamento arriva a ogni PM; sette skill servono anche l’ufficio tecnico.',
  filt_all:'Project management office · 18',
  filt_ut:'Ufficio tecnico · 7',
- apps_h:'Quattro app web, i dati aziendali live in un solo posto',
+ apps_h:'Due app web, i dati aziendali live in un solo posto',
  apps_lead:'Un solo accesso Microsoft e dati aziendali aggiornati; quella satellitare si ricalcola da sola ogni settimana. Qui sotto le app vere, con dati inventati: provale.',
  apps_note:'Demo su dati fittizi. Le app reali sono dietro l’accesso aziendale.',
  br_h:'Un second brain che ogni AI può leggere',
@@ -527,7 +677,7 @@ const IT={
  ft_d:'Project Management · Agentic AI Workflows · Treviso, Italia',
  ft_btn:'Collegati su LinkedIn',
  pl1:'Skill condivise con lo staff, aggiornamenti centralizzati',
- pl2:'Quattro app web interne, per risolvere problemi e semplificare i processi',
+ pl2:'Due app web interne, per risolvere problemi e semplificare i processi',
  pl3:'Un second brain aggiornato in automatico mentre l’azienda cresce',
  pl4:'Una nuova cultura del lavoro',
  p2_cta:'Parliamone',
@@ -554,7 +704,7 @@ const L=(en,it)=>lang==='it'?it:en;
 const nodes=[
  {id:'pm',x:280,y:220,r:58,t:['PM office','Ufficio PM'],c:'#26292e',h:['The PM office','L’ufficio PM'],d:['Four PMs running a multi-site solar and wind O&M portfolio. Everything started here.','Quattro PM su un portafoglio O&M fotovoltaico ed eolico multi-sito. Tutto è nato qui.']},
  {id:'sk',x:110,y:95,r:44,t:['18 skills','18 skill'],c:'#4a5058',h:['Company AI skills','Skill di AI aziendali'],d:['Procedures for mail, tickets, quotes, orders, reports, calibrations and archive, shared with every PM.','Procedure per mail, ticket, preventivi, ordini, report, tarature e archivio, condivise con ogni PM.']},
- {id:'ap',x:455,y:95,r:44,t:['4 apps','4 app'],c:'#b3122e',h:['Internal ad hoc apps','App interne su misura'],d:['PLANNER, iMAPS, ORBIT and STATUS: one Microsoft sign-in, live company data.','PLANNER, iMAPS, ORBIT e STATUS: un solo accesso Microsoft, dati aziendali aggiornati.']},
+ {id:'ap',x:455,y:95,r:44,t:['2 apps','2 app'],c:'#b3122e',h:['Internal ad hoc apps','App interne su misura'],d:['STATUS, open to the whole company, and ORBIT, arriving next: one Microsoft sign-in, live company data.','STATUS, aperta a tutta l’azienda, e ORBIT, in arrivo: un solo accesso Microsoft, dati aziendali aggiornati.']},
  {id:'br',x:455,y:350,r:44,t:['2nd brain','2nd brain'],c:'#2b9e6b',h:['Second brain','Second brain'],d:['An Obsidian wiki rebuilt every Friday by a scheduled agent, read by Claude and Grok.','Una wiki Obsidian ricostruita ogni venerdì da un agente programmato, letta da Claude e Grok.']},
  {id:'ut',x:110,y:350,r:44,t:['Tech office','Uff. tecnico'],c:'#6c737c',h:['Technical office','Ufficio tecnico'],d:['Second office on board: seven shared skills, training by me, a mail skill on the way.','Secondo ufficio coinvolto: sette skill condivise, formazione tenuta da me, una skill mail in arrivo.']},
  {id:'sy',x:280,y:40,r:34,t:['Systems','Sistemi'],c:'#9aa1a9',h:['Company systems','Sistemi aziendali'],d:['SharePoint, Outlook, Teams, ticketing and ERP. Agents read; writing needs human approval.','SharePoint, Outlook, Teams, ticketing ed ERP. Gli agenti leggono; per scrivere serve l’approvazione umana.']}
@@ -607,18 +757,16 @@ $('#filt').addEventListener('click',e=>{const b=e.target.closest('button');if(b)
 
 
 const apps={
- planner:{n:'PLANNER',h:['Who is where, all week','Chi è dove, tutta la settimana'],d:['Built as a day-by-day board of technicians and subcontractors, saved to SharePoint: one plan for the whole team.','Costruita come board giornaliera di tecnici e subappaltatori, salvata su SharePoint: un solo piano per tutto il team.'],b:[['Drag a job to move it, stretch it to extend it','Trascina un lavoro per spostarlo, tiralo per allungarlo'],['Team load, conflicts and jobs to confirm at a glance','Carico del team, conflitti e lavori da confermare a colpo d’occhio'],['Installable on phone and desktop','Installabile su telefono e PC']]},
- imaps:{n:'iMAPS',h:['Plant maps down to the single module','Mappe degli impianti fino al singolo modulo'],d:['Every module mapped by inverter, string and position, with as-built brand and model. Fault surveys as layers, serials tracked through replacements, PDF export.','Ogni modulo mappato per inverter, stringa e posizione, con marca e modello da as-built. Rilevazioni guasti come livelli, seriali tracciati nelle sostituzioni, export PDF.'],b:[['Zoom in and tap a module','Fai zoom e tocca un modulo'],['Filter by survey, select many, log replacements','Filtra per rilevazione, seleziona più moduli, registra sostituzioni'],['Pen-marked sheets imported from a photo','Fogli segnati a penna importati da una foto']]},
- orbit:{n:'ORBIT',h:['Grass growth from orbit','La crescita dell’erba vista dal satellite'],d:['Satellite vegetation monitoring for ground-mounted plants. Runs by itself every Monday and flags where mowing is due.','Monitoraggio satellitare della vegetazione negli impianti a terra. Gira da solo ogni lunedì e segnala dove serve lo sfalcio.'],b:[['A traffic light per plant: mow, plan, all good','Un semaforo per impianto: tagliare, programmare, in ordine'],['Open a plant: regrowth and 18-month trend','Apri un impianto: ricrescita e andamento di 18 mesi'],['Runs unattended every week','Gira da solo ogni settimana']]},
- status:{n:'STATUS',h:['Every maintenance at a glance','Tutte le manutenzioni a colpo d’occhio'],d:['Live O&M status of the whole portfolio, read from the master register at every opening.','Stato O&M live di tutto il portafoglio, letto dal registro master a ogni apertura.'],b:[['Press Enter, then explore map and services','Premi Entra, poi esplora mappa e servizi'],['Visits done and due, service by service','Uscite fatte e da fare, servizio per servizio'],['Read-only, always current','Sola lettura, sempre aggiornata']]}
+ status:{n:'STATUS',w:['In use company-wide','In uso in tutta l’azienda'],h:['Every maintenance at a glance','Tutte le manutenzioni a colpo d’occhio'],d:['Live O&M status of the whole portfolio, read from the master register at every opening.','Stato O&M live di tutto il portafoglio, letto dal registro master a ogni apertura.'],b:[['Press Enter, then explore map and services','Premi Entra, poi esplora mappa e servizi'],['Visits done and due, service by service','Uscite fatte e da fare, servizio per servizio'],['Read-only, always current','Sola lettura, sempre aggiornata']]},
+ orbit:{n:'ORBIT',next:1,w:['Arriving next','In arrivo'],h:['Grass growth from orbit','La crescita dell’erba vista dal satellite'],d:['Satellite vegetation monitoring for ground-mounted plants. Runs by itself every Monday and flags where mowing is due.','Monitoraggio satellitare della vegetazione negli impianti a terra. Gira da solo ogni lunedì e segnala dove serve lo sfalcio.'],b:[['A traffic light per plant: mow, plan, all good','Un semaforo per impianto: tagliare, programmare, in ordine'],['Open a plant: regrowth and 18-month trend','Apri un impianto: ricrescita e andamento di 18 mesi'],['Runs unattended every week','Gira da solo ogni settimana']]}
 };
-const CS={"planner": [["Weekly planning lived in spreadsheets, hard to read and to share.", "La pianificazione settimanale viveva in fogli di calcolo, difficili da leggere e condividere."], ["HTML and JavaScript · Microsoft sign-in · Microsoft Graph · SharePoint", "HTML e JavaScript · accesso Microsoft · Microsoft Graph · SharePoint"]], "imaps": [["Finding one faulty or replaced module among thousands, on paper drawings.", "Trovare un modulo guasto o sostituito tra migliaia, su disegni di carta."], ["HTML and JavaScript · Python for plant geometry · Microsoft Graph · SharePoint", "HTML e JavaScript · Python per la geometria degli impianti · Microsoft Graph · SharePoint"]], "orbit": [["Knowing where grass needs mowing without going on site to look.", "Sapere dove serve lo sfalcio senza andare sul posto a guardare."], ["Python · Copernicus Sentinel-2 · GitHub Actions · encrypted results", "Python · Copernicus Sentinel-2 · GitHub Actions · risultati cifrati"]], "status": [["A status page that had to be regenerated to stay current.", "Una pagina di stato da rigenerare ogni volta per restare aggiornata."], ["HTML and JavaScript · reads the Excel register in the browser · read-only", "HTML e JavaScript · legge il registro Excel nel browser · sola lettura"]]};
-const SRC={planner:'demo/planner.html',imaps:'demo/imaps.html#demo-field',orbit:'demo/orbit.html#impianti',status:'demo/status.html'};
-let cur='planner';
+const CS={"orbit": [["Knowing where grass needs mowing without going on site to look.", "Sapere dove serve lo sfalcio senza andare sul posto a guardare."], ["Python · Copernicus Sentinel-2 · GitHub Actions · encrypted results", "Python · Copernicus Sentinel-2 · GitHub Actions · risultati cifrati"]], "status": [["A status page that had to be regenerated to stay current.", "Una pagina di stato da rigenerare ogni volta per restare aggiornata."], ["HTML and JavaScript · reads the Excel register in the browser · read-only", "HTML e JavaScript · legge il registro Excel nel browser · sola lettura"]]};
+const SRC={orbit:'demo/orbit.html#impianti',status:'demo/status.html'};
+let cur='status';
 const drawApp=()=>{
  const a=apps[cur];
  $('#tabs').innerHTML=Object.entries(apps).map(([k,x])=>`<button role="tab" data-k="${k}" aria-selected="${k===cur}">${x.n}</button>`).join('');
- $('#appview').innerHTML=`<div class="app"><div class="desc"><h3>${esc(L(...a.h))}</h3><div class="story"><div><b>${L('Problem','Problema')}</b><span>${esc(L(...CS[cur][0]))}</span></div><div><b>${L('What I built','Cosa ho costruito')}</b><span>${esc(L(...a.d))}</span></div></div><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul><p class="stack">${esc(L(...CS[cur][1]))}</p>${lang==='en'?'<p class="stack">The app interface is in Italian, as used by the team.</p>':''}<a class="full" href="${SRC[cur]}" target="_blank" rel="noopener">${L('Open full screen ↗','Apri a tutto schermo ↗')}</a></div><div class="dev"><div class="bar"><i></i><i></i><i></i><b>${a.n}</b><small>${L('real app · fictional data','app vera · dati fittizi')}</small></div>${PH.matches?`<a class="poster" href="${SRC[cur]}" target="_blank" rel="noopener" aria-label="${a.n} demo"><iframe src="${SRC[cur]}" tabindex="-1" aria-hidden="true" scrolling="no" loading="lazy"></iframe><span>${L('Try the demo ↗','Prova la demo ↗')}</span></a>`:`<iframe class="appframe" src="${SRC[cur]}" title="${a.n} demo" loading="lazy"></iframe>`}</div></div>`;
+ $('#appview').innerHTML=`<div class="app"><div class="desc"><span class="badge${a.next?' wip':''}">${esc(L(...a.w))}</span><h3>${esc(L(...a.h))}</h3><div class="story"><div><b>${L('Problem','Problema')}</b><span>${esc(L(...CS[cur][0]))}</span></div><div><b>${L('What I built','Cosa ho costruito')}</b><span>${esc(L(...a.d))}</span></div></div><ul>${a.b.map(x=>`<li>${esc(L(...x))}</li>`).join('')}</ul><p class="stack">${esc(L(...CS[cur][1]))}</p>${lang==='en'?'<p class="stack">The app interface is in Italian, as used by the team.</p>':''}<a class="full" href="${SRC[cur]}" target="_blank" rel="noopener">${L('Open full screen ↗','Apri a tutto schermo ↗')}</a></div><div class="dev"><div class="bar"><i></i><i></i><i></i><b>${a.n}</b><small>${L('real app · fictional data','app vera · dati fittizi')}</small></div>${PH.matches?`<a class="poster" href="${SRC[cur]}" target="_blank" rel="noopener" aria-label="${a.n} demo"><iframe src="${SRC[cur]}" tabindex="-1" aria-hidden="true" scrolling="no" loading="lazy"></iframe><span>${L('Try the demo ↗','Prova la demo ↗')}</span></a>`:`<iframe class="appframe" src="${SRC[cur]}" title="${a.n} demo" loading="lazy"></iframe>`}</div></div>`;
 };
 const PH=matchMedia('(max-width:640px)');PH.addEventListener('change',drawApp);
 // phone preview of STATUS: skip its welcome screen
@@ -641,9 +789,9 @@ const tl=[
  [['2026','2026'],['First skills in the PM office','Le prime skill nell’ufficio PM'],['Daily O&M procedures written as AI skills: quotes, reports, archive.','Le procedure O&M quotidiane scritte come skill di AI: preventivi, report, archivio.']],
  [['2026','2026'],['Shared with the whole PM team','Condivise con tutto il team PM'],['One maintainer, automatic updates for every PM.','Un solo manutentore, aggiornamenti automatici per ogni PM.']],
  [['2026','2026'],['Technical office onboarded','Coinvolto l’ufficio tecnico'],['Seven skills shared, training by me, a mail skill on the way.','Sette skill condivise, formazione tenuta da me, una skill mail in arrivo.']],
- [['2026','2026'],['Four internal apps','Quattro app interne'],['PLANNER, iMAPS, ORBIT and STATUS.','PLANNER, iMAPS, ORBIT e STATUS.']],
+ [['2026','2026'],['Two internal apps','Due app interne'],['STATUS, now open to the whole company, and ORBIT, arriving next.','STATUS, ora aperta a tutta l’azienda, e ORBIT, in arrivo.']],
  [['2026','2026'],['Automation without a PC','Automazione senza PC'],['ORBIT runs weekly on GitHub Actions; the second brain starts in Obsidian.','ORBIT gira ogni settimana su GitHub Actions; nasce il second brain in Obsidian.']],
- [['2026','2026'],['One sign-in, one knowledge base','Un accesso, una base di conoscenza'],['One Microsoft sign-in for all four apps; the second brain rebuilt weekly for Claude and Grok.','Un unico accesso Microsoft per le quattro app; il second brain ricostruito ogni settimana per Claude e Grok.']]
+ [['2026','2026'],['One sign-in, one knowledge base','Un accesso, una base di conoscenza'],['One Microsoft sign-in for both apps; the second brain rebuilt weekly for Claude and Grok.','Un unico accesso Microsoft per le due app; il second brain ricostruito ogni settimana per Claude e Grok.']]
 ];
 const drawTl=()=>{$('#tl').innerHTML=tl.map((t,i)=>`<div>${i&&L(...t[0])===L(...tl[i-1][0])?'':`<b>${L(...t[0])}</b>`}<span><h3>${esc(L(...t[1]))}</h3><p>${esc(L(...t[2]))}</p></span></div>`).join('')};
 
@@ -663,13 +811,54 @@ const drawTr=()=>{if(!$('#trace'))return;const I=incs[ic];
   return `<div class="hop"><span class="dot" style="background:${k<=I.ko?'#2b9e6b':'var(--line)'}"></span><span><b>${h[0]}</b> <small>${esc(L(...h[1]))}</small></span><small>${h[2]}</small></div>`+(k<hops.length-1?`<div class="link l${st}"><i></i><span>${msgs[k]} ${st==='ok'?'✓':st==='ko'?L('✗ stops here','✗ si ferma qui'):''}</span></div>`:'');}).join('')}</div><div class="verdict2"><b>${L('Root cause','Causa')}:</b> ${esc(L(...I.v))}</div>`;};
 $('#trace')&&$('#trace').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(b){ic=+b.dataset.i;drawTr()}});
 
+/* ---------- OVERSUN ---------- */
+function sunSvg(){const p=(r,a)=>[(400+r*Math.cos(a)).toFixed(1),(400+r*Math.sin(a)).toFixed(1)];let t='';for(let i=0;i<120;i++){const a=i*Math.PI/60,L=i%10==0?34:i%5==0?20:9,[x,y]=p(338,a),[X,Y]=p(338+L,a);t+=`<path d="M${x} ${y}L${X} ${Y}" opacity="${i%10==0?.9:i%5==0?.6:.35}"/>`}
+return `<svg viewBox="0 0 800 800" fill="none"><defs><radialGradient id="sg${sunSvg.n=(sunSvg.n||0)+1}"><stop offset="0" stop-color="#17b3e8" stop-opacity=".5"/><stop offset=".55" stop-color="#2a55c8" stop-opacity=".22"/><stop offset="1" stop-color="#2a55c8" stop-opacity="0"/></radialGradient></defs><circle cx="400" cy="400" r="400" fill="url(#sg${sunSvg.n})"/><circle cx="400" cy="400" r="318" stroke="#17b3e8" stroke-width="1.6" opacity=".85"/><circle cx="400" cy="400" r="306" stroke="#fff" opacity=".16"/><g class="rays" stroke="#8fdcf7" stroke-width="1.5" stroke-linecap="round">${t}</g></svg>`}
+function fieldSvg(){const P=(x,z)=>[(800+x*620/z).toFixed(1),(300/z).toFixed(1)],q=(a,b,c,d)=>'M'+P(a,c)+'L'+P(b,c)+'L'+P(b,d)+'L'+P(a,d)+'Z';let s='';
+for(let r=0;r<11;r++){const z=1+r*.62*(1+r*.09),d=z+.36*(1+r*.09),n=Math.ceil(1.45*z/.62)+1;for(let i=-n;i<n;i++){const x=i*.62+.03,X=x+.56,g=Math.exp(-Math.pow((x+.28)/(.55*z),2)),o=(.92-r*.055).toFixed(2);let l='';for(let k=1;k<4;k++){const u=x+k*.14;l+='M'+P(u,z)+'L'+P(u,d)}const m=2*z*d/(z+d);l+='M'+P(x,m)+'L'+P(X,m);
+s+=`<g opacity="${o}"><path d="${q(x,X,z,d)}" fill="#12308a" stroke="#6fc9ee" stroke-width=".9"/><path d="${q(x,X,z,d)}" fill="#17b3e8" opacity="${(g*.55).toFixed(2)}"/><path d="${l}" stroke="#9fdcf5" stroke-width=".6" opacity=".55"/></g>`}}
+return `<svg viewBox="0 0 1600 300" preserveAspectRatio="xMidYMin slice" fill="none">${s}</svg>`}
+document.querySelectorAll('[data-scene]').forEach(s=>s.innerHTML='<div class="sun">'+sunSvg()+'</div><div class="field">'+fieldSvg()+'</div>');
+{const c=$('.pcard.ov');new IntersectionObserver(e=>e.forEach(x=>c.classList.toggle('up',x.isIntersecting)),{threshold:.6}).observe(c)}
+// the dawn follows the scroll; without motion it stays at full light
+{const d=$('.dawn'),ls=[...d.querySelectorAll('h2 span')],still=matchMedia('(prefers-reduced-motion:reduce)');let w=0;
+ const r=(p,a,b)=>{const x=Math.min(1,Math.max(0,(p-a)/(b-a)));return x*x*(3-2*x)},set=(k,v)=>d.style.setProperty(k,v.toFixed(3));
+ const draw=()=>{w=0;const b=d.getBoundingClientRect(),st=still.matches;if(!st&&(b.top>innerHeight*1.2||b.bottom<-innerHeight*.2))return;
+  const p=st?1:Math.min(1,Math.max(0,-b.top/(b.height-innerHeight)));
+  set('--n',r(p,.05,.5));set('--s',r(p,.12,.72));set('--f',r(p,.3,.8));set('--q',st?0:1-r(p,.2,.36));set('--e',r(p,.34,.5));
+  ls.forEach((l,i)=>l.style.setProperty('--l',r(p,.42+i*.045,.54+i*.045).toFixed(3)));
+  const k=d.querySelector('.rowb'),on=p>.7;k.style.opacity=r(p,.72,.84);k.style.pointerEvents=on?'':'none';k.inert=!on;d.querySelector('.pay').style.opacity=r(p,.68,.8)};
+ const ask=()=>{if(!w)w=requestAnimationFrame(draw)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);still.addEventListener('change',ask);draw()}
+
+// mark & snap
+const SN={marks:new Set(['2-A5']),shot:null,job:false,busy:false};
+const cells=[];for(let t=1;t<=3;t++)for(let r=0;r<2;r++)for(let c=1;c<=12;c++)cells.push({id:t+'-'+'AB'[r]+c,t,x:8+(c-1)*42,y:26+(t-1)*108+r*36,i:(t-1)*24+r*12+c});
+const lab=c=>L('Table ','Tavolo ')+c.t+', '+c.id.split('-')[1],sn=c=>String(99900000104000+c.i*37);
+const jit=(c,k)=>((c.i*53+k*31)%9)-4;
+const drawSheet=()=>{$('#sheet').innerHTML=[1,2,3].map(t=>`<text x="8" y="${18+(t-1)*108}" font-size="14" font-weight="600" fill="#5b5870" font-family="Inter,sans-serif">T${t}</text>`).join('')+cells.map(c=>`<g class="mk" tabindex="0" role="button" data-id="${c.id}" aria-label="${lab(c)}" aria-pressed="${SN.marks.has(c.id)}"><rect x="${c.x}" y="${c.y}" width="42" height="36" fill="#fff" stroke="#8d89a6" stroke-width="1.3"/><path d="M${c.x+9+jit(c,1)/2} ${c.y+7+jit(c,2)/2}L${c.x+34+jit(c,3)/2} ${c.y+30+jit(c,4)/2}"/><path d="M${c.x+33+jit(c,5)/2} ${c.y+6+jit(c,6)/2}L${c.x+9+jit(c,7)/2} ${c.y+31+jit(c,8)/2}"/></g>`).join('')};
+const drawSnap=()=>{const n=SN.marks.size,s=SN.shot,hit=s?cells.filter(c=>s.has(c.id)):[];
+ $('#shut').textContent=s?L('Start over','Ricomincia'):L('Snap','Scatta');$('#shut').classList.toggle('re',!!s);$('#shut').disabled=!s&&!n||SN.busy;
+ $('#snhint').textContent=SN.busy?L('Reading the marks…','Leggo i segni…'):s?L('Read: ','Letti: ')+hit.length+L(hit.length===1?' broken module.':' broken modules.',hit.length===1?' modulo rotto.':' moduli rotti.'):n?L('Tap more modules to cross them out, then snap.','Tocca altri moduli per segnarli, poi scatta.'):L('Tap a module to cross it out.','Tocca un modulo per segnarlo.');
+ const o=$('#app2');o.classList.toggle('off',!s);
+ o.innerHTML=`<div class="top"><span class="ovw"><span class="im"><i>i</i>MAPS</span></span><small>${L('Solar Hill','Collina Solare')}</small><strong>${hit.length}</strong><small>${L('to replace','da sostituire')}</small></div><div class="mp"><svg viewBox="0 0 520 190" aria-hidden="true">${cells.map(c=>{const y=8+(c.t-1)*62+(c.id.includes('B')?25:0);return `<rect x="${c.x}" y="${y}" width="42" height="25" fill="#eceaf4" stroke="#c9c5da"/>`}).join('')}${hit.map((c,k)=>{const y=8+(c.t-1)*62+(c.id.includes('B')?25:0);return `<rect class="hit" style="animation-delay:${.15+k*.09}s" x="${c.x+4}" y="${y+3}" width="34" height="19" rx="3" fill="#ff2e7e"/>`}).join('')}</svg></div><div class="tb">${s?`<table><thead><tr><th>${L('Module','Modulo')}</th><th>${L('Old serial','Seriale vecchio')}</th><th>${L('New serial','Seriale nuovo')}</th></tr></thead><tbody>${hit.slice(0,5).map((c,k)=>`<tr style="animation-delay:${.3+k*.09}s"><td>T${c.t} · ${c.id.split('-')[1]}</td><td>${sn(c)}</td><td>${L('to fill in','da compilare')}</td></tr>`).join('')}</tbody></table>${hit.length>5?`<p class="note" style="color:#5b5870;margin:8px 6px 0">${L('and '+(hit.length-5)+' more','e altri '+(hit.length-5))}</p>`:''}`:`<p class="empty">${L('Your photo lands here, already a list.','La tua foto arriva qui, già trasformata in elenco.')}</p>`}</div>${s?`<div class="ft">${SN.job?`<div class="wk">${L('Mon,Tue,Wed,Thu,Fri','Lun,Mar,Mer,Gio,Ven').split(',').map(x=>`<span>${x}</span>`).join('')}<div class="jb">${hit.length===1?L('Replace 1 module','Sostituzione di 1 modulo'):L('Replace '+hit.length+' modules','Sostituzione di '+hit.length+' moduli')}<small>PLANNER · Marta F.</small></div></div>`:`<button type="button" id="mkjob">${L('Create the job in PLANNER','Crea il lavoro in PLANNER')}</button>`}</div>`:''}`};
+const mark=g=>{if(SN.shot||SN.busy)return;const id=g.dataset.id,on=!SN.marks.has(id);on?SN.marks.add(id):SN.marks.delete(id);g.setAttribute('aria-pressed',on);drawSnap()};
+$('#sheet').addEventListener('click',e=>{const g=e.target.closest('.mk');if(g)mark(g)});
+$('#sheet').addEventListener('keydown',e=>{const g=e.target.closest('.mk');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();mark(g)}});
+$('#shut').addEventListener('click',()=>{const d=$('#desk');if(SN.shot){SN.shot=null;SN.job=false;SN.marks.clear();d.className='desk';drawSheet();return drawSnap()}
+ SN.busy=true;d.classList.add('aim','shot');drawSnap();setTimeout(()=>d.classList.add('flash'),450);
+ setTimeout(()=>{SN.busy=false;SN.shot=new Set(SN.marks);d.classList.remove('aim','flash');drawSnap();if(innerWidth<=860)$('#app2').scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})},1000)});
+$('#app2').addEventListener('click',e=>{if(e.target.id==='mkjob'){SN.job=true;drawSnap();$('#app2').querySelectorAll('.hit,tbody tr').forEach(x=>{x.style.animation='none';x.style.opacity=1})}});
+const drawOv=()=>{drawSheet();drawSnap();document.querySelectorAll('[data-ovl]').forEach(a=>a.href='https://oversunsoftware.com/'+lang+'/');
+ const u='demo/oversun/index.html?l='+lang;$('#ovdemo').innerHTML=`<div class="dev"><div class="bar"><i></i><i></i><i></i><b>OVERSUN</b><small>${L('real app · fictional data','app vera · dati fittizi')}</small></div>${PH.matches?`<a class="poster" href="${u}" target="_blank" rel="noopener" aria-label="OVERSUN demo"><iframe src="${u}" tabindex="-1" aria-hidden="true" scrolling="no" loading="lazy"></iframe><span>${L('Try the demo ↗','Prova la demo ↗')}</span></a>`:`<iframe class="appframe" src="${u}" title="OVERSUN demo" loading="lazy"></iframe>`}</div>`};
+PH.addEventListener('change',()=>drawOv());
+
 const setLang=l=>{
  lang=l==='it'?'it':'en';
  document.documentElement.lang=lang;
  
  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;el.innerHTML=(lang==='it'&&IT[k])?IT[k]:EN[k]});
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
- drawEco();drawSk();drawApp();drawNet();drawTl();drawTr();
+ drawEco();drawSk();drawApp();drawNet();drawTl();drawTr();drawOv();
  try{localStorage.setItem('pf-lang',lang)}catch(e){}
  const u=new URL(location.href);if(lang==='it')u.searchParams.set('lang','it');else u.searchParams.delete('lang');history.replaceState(null,'',u);
 };
