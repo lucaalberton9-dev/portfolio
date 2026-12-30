@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>OVERSUN demo</title>
+<meta name="robots" content="noindex"><link rel="icon" href="icona.svg"><link rel="stylesheet" href="caratteri.css"><style>
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{height:100dvh;display:flex;flex-direction:column;overflow:hidden;background:#0c1424;color:#f2f5fa;font:500 14px "IBM Plex Sans",system-ui,sans-serif}
+nav{flex:none;display:flex;align-items:stretch;gap:4px;height:46px;padding:0 12px}
+nav button{font:inherit;color:#9aaccb;background:none;border:0;padding:0 14px;cursor:pointer;border-bottom:3px solid transparent;border-top:3px solid transparent;font-weight:600;letter-spacing:.04em}
+nav button:hover{color:#fff}nav button[aria-current]{color:#fff;border-bottom-color:#17b3e8}nav button:focus-visible{outline:2px solid #17b3e8;outline-offset:-3px}
+.br{display:flex;align-items:center;gap:9px;margin:0 14px 0 4px;font-size:16px;font-weight:700;letter-spacing:.14em}.br svg{width:24px;height:24px}
+.az{margin-left:auto;align-self:center;font-size:12px;color:#9aaccb;white-space:nowrap}
+iframe{flex:1;min-height:0;width:100%;border:0;background:#121d31}iframe[hidden]{display:none}
+.ji{text-transform:none;font:300 1.5em/0 Jost,sans-serif;-webkit-text-stroke:.6px;letter-spacing:.1em}
+@media(max-width:600px){.br{margin:0 2px 0 0;font-size:13px;letter-spacing:.08em;gap:6px}.br svg{width:20px;height:20px}nav button{padding:0 9px}.az{display:none}}
+</style></head><body>
+<nav aria-label="App"><span class="br"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M5.500 14a6.500 6.500 0 0 1 13 0z" fill="#17b3e8"/><path d="M2 18h20M6 21.500h12" stroke="#fff" stroke-width="1.8"/><path d="M12 2v2.500M3.800 6.300l1.700 1.700M20.200 6.300l-1.700 1.700" stroke="#17b3e8" stroke-width="1.8"/></svg>OVERSUN</span><button data-v="planner">PLANNER</button><button data-v="imaps" aria-label="iMAPS"><i class="ji">i</i>MAPS</button><span class="az" id="az"></span></nav>
+<script>window.OV={lingua:new URLSearchParams(location.search).get('l')==='it'?'it':'en'};document.documentElement.lang=OV.lingua</script>
+<script src="testi-en.js"></script><script src="lingua.js"></script><script src="esempio.js"></script><script src="esempio-mappe.js"></script><script src="esempio-en.js"></script><script src="demo.js"></script>
+</body></html>
